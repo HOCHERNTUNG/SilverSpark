@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Senior Profile - Uncle Tan</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS with custom config -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed-variant": "#653e00",
+                        "tertiary-fixed": "#f8dcdc",
+                        "on-tertiary-fixed-variant": "#554243",
+                        "outline-variant": "#d8c3ad",
+                        "primary-container": "#f59e0b",
+                        "on-secondary-fixed-variant": "#294e3f",
+                        "on-surface-variant": "#534434",
+                        "on-error-container": "#93000a",
+                        "on-primary": "#ffffff",
+                        "surface-dim": "#d0dbed",
+                        "primary-fixed-dim": "#ffb95f",
+                        "on-tertiary-container": "#513f3f",
+                        "inverse-on-surface": "#eaf1ff",
+                        "surface-container": "#e6eeff",
+                        "on-secondary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "surface-tint": "#855300",
+                        "on-tertiary-fixed": "#261818",
+                        "surface-bright": "#f8f9ff",
+                        "tertiary": "#6e595a",
+                        "tertiary-container": "#c4abab",
+                        "background": "#f8f9ff",
+                        "inverse-primary": "#ffb95f",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-variant": "#d9e3f6",
+                        "secondary-container": "#c3ecd7",
+                        "primary-fixed": "#ffddb8",
+                        "surface-container-high": "#dee9fc",
+                        "on-secondary-container": "#476c5b",
+                        "outline": "#867461",
+                        "surface-container-highest": "#d9e3f6",
+                        "secondary-fixed": "#c3ecd7",
+                        "on-primary-container": "#613b00",
+                        "surface-container-low": "#eff4ff",
+                        "error": "#ba1a1a",
+                        "error-container": "#ffdad6",
+                        "on-primary-fixed": "#2a1700",
+                        "secondary": "#416656",
+                        "on-surface": "#121c2a",
+                        "tertiary-fixed-dim": "#dbc0c0",
+                        "surface": "#f8f9ff",
+                        "inverse-surface": "#27313f",
+                        "primary": "#855300",
+                        "on-secondary-fixed": "#002115",
+                        "on-background": "#121c2a",
+                        "secondary-fixed-dim": "#a8cfbc"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px",
+                        "24": "24px" // Added for specific card radius requirement
+                    },
+                    spacing: {
+                        "sm": "12px",
+                        "gutter": "24px",
+                        "container-max": "1200px",
+                        "xs": "4px",
+                        "xl": "64px",
+                        "base": "8px",
+                        "lg": "40px",
+                        "md": "24px"
+                    },
+                    fontFamily: {
+                        "caption": ["Inter"],
+                        "label-lg": ["Inter"],
+                        "display-lg-mobile": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-lg": ["Inter"]
+                    },
+                    fontSize: {
+                        "caption": ["14px", { "lineHeight": "20px", "fontWeight": "500" }],
+                        "label-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+                        "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-lg": ["20px", { "lineHeight": "30px", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-md": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }]
+                    },
+                    boxShadow: {
+                        'tactile': '0 10px 30px -5px rgba(0, 0, 0, 0.05)', // Approximation of the requested soft shadow
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        /* Smooth scrolling */
+        html { scroll-behavior: smooth; }
+        /* Custom scrollbar for webkit */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: #d8c3ad; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #867461; }
+    </style>
+</head>
+<body class="bg-background text-on-background flex flex-col md:flex-row h-screen overflow-hidden">
+<!-- Mobile Top Navigation (Visible only on mobile) -->
+<header class="md:hidden flex justify-between items-center w-full px-gutter h-[80px] bg-surface dark:bg-inverse-surface shadow-sm z-50 shrink-0">
+<div class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed-dim">
+            SilverSpark @ Bukit Merah
+        </div>
+<div class="flex items-center gap-4">
+<button class="hover:bg-surface-container-low dark:hover:bg-surface-container-highest transition-colors p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed-dim" style="font-variation-settings: 'FILL' 1;">notifications</span>
+</button>
+<div class="h-10 w-10 rounded-full bg-surface-variant overflow-hidden border border-outline-variant">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="A small, circular profile picture of an elderly Asian man with a warm smile, wearing a casual polo shirt, soft lighting, modern corporate style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBet_m38dkYFpK2nqqtT67s1nVXTpv-W0TBR4wN8AIoIrJT38-9TKJmGoBqeFJfzbEp3xRcrpXi4K_0Goj_fccTgqbNV_KuK83kPhwkREbbLxNhX3nKRURfVtCpq1-tGLSuMs5aXONuF99xvStbRC-wYtD4EUq1RWCJs6JqAe9Zw-wldufCUMQ5I4nyLjjUPaa_h2YpEKRgzmYpQetrZH0XouxaLi7_U5eDs3V0ounPUNeJRyDqW8rBqSF7464XUc6ExlGCvN-D9uFh"/>
+</div>
+</div>
+</header>
+<!-- Desktop Side Navigation (Visible only on desktop) -->
+<nav class="hidden md:flex flex-col h-full py-md px-sm border-r border-outline-variant dark:border-outline bg-surface-container-low dark:bg-surface-container-highest w-[280px] shrink-0 z-40">
+<div class="mb-xl px-sm">
+<h1 class="font-headline-md text-headline-md font-bold text-primary">SilverSpark</h1>
+<p class="font-caption text-caption text-on-surface-variant mt-1">Community Memory</p>
+</div>
+<div class="flex flex-col gap-2 flex-1">
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed hover:bg-surface-container-high transition-all" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-label-lg text-label-lg">Dashboard</span>
+</a>
+<!-- Active State: Community Memory -->
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl bg-surface-container-high text-primary dark:text-primary-fixed-dim font-bold transition-all scale-[0.98]" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">auto_stories</span>
+<span class="font-label-lg text-label-lg">Community Memory</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed hover:bg-surface-container-high transition-all" href="#">
+<span class="material-symbols-outlined">add_circle</span>
+<span class="font-label-lg text-label-lg">Capture</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed hover:bg-surface-container-high transition-all" href="#">
+<span class="material-symbols-outlined">analytics</span>
+<span class="font-label-lg text-label-lg">Insights</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed hover:bg-surface-container-high transition-all mt-auto" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-label-lg text-label-lg">Settings</span>
+</a>
+</div>
+<div class="mt-8 px-2">
+<button class="w-full bg-primary-container text-on-primary-container font-label-lg text-label-lg py-4 rounded-xl flex items-center justify-center gap-2 hover:opacity-90 transition-opacity min-h-[56px]">
+<span class="material-symbols-outlined">photo_camera</span>
+                Capture Story
+            </button>
+</div>
+</nav>
+<!-- Main Content Area -->
+<main class="flex-1 overflow-y-auto px-gutter py-md md:py-xl bg-background relative">
+<div class="max-w-container-max mx-auto w-full flex flex-col gap-lg">
+<!-- Breadcrumb / Back (Contextual, but fitting for a profile drill-down) -->
+<div class="flex items-center gap-2 text-on-surface-variant mb-4">
+<span class="material-symbols-outlined text-[20px]">arrow_back</span>
+<span class="font-caption text-caption cursor-pointer hover:text-primary">Back to Community Archive</span>
+</div>
+<!-- Bento Grid Layout for Content -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Left Column: Bio & Context (Sticky on desktop) -->
+<div class="md:col-span-4 flex flex-col gap-gutter self-start md:sticky md:top-xl">
+<!-- Bio Card -->
+<div class="bg-surface rounded-24 p-8 shadow-tactile border border-outline-variant flex flex-col items-center text-center">
+<div class="w-32 h-32 rounded-full overflow-hidden mb-6 border-4 border-surface-container-low shadow-sm">
+<img class="w-full h-full object-cover" data-alt="A high-quality portrait of an elderly Singaporean man, Uncle Tan, in his 70s. He has a warm, weathered face, short grey hair, and is wearing a neat, light-colored collared shirt. Soft, natural lighting, modern corporate style, light cream background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKg5wwUTYZbBwXdY5s_qzLdsf0U8jOYjnzQUvHgleKMnlLhhCLWoluk3Ps5_KigOt2FPTwd6jH1OW8mOoDuFWxHRjktz_J-rS2zdJlIF7QxawxkGByPMbraF3uWEpn_Ztn64Ypdl0KUXZrTRhLLwLsTOVzP_0smNkSmyymjeQENvMmbyIslvbCBqoKX9-rh4SOIk0vaMXeKZFvuiGLqpRcmBStRsto5uAmzxt55l3I7paN8BlUWxhZ2WWXv1Tiqy8LV6_qVG_8HESA"/>
+</div>
+<h2 class="font-display-lg-mobile md:font-display-lg text-on-surface mb-2">Uncle Tan</h2>
+<p class="font-body-lg text-on-surface-variant mb-6">Former Taxi Driver, resident of Bukit Merah for 40 years.</p>
+<div class="flex flex-wrap gap-2 justify-center mb-6">
+<span class="px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full font-caption text-caption flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">local_taxi</span>
+                                Taxi Driver
+                            </span>
+<span class="px-3 py-1 bg-surface-container-high text-on-surface-variant rounded-full font-caption text-caption">
+                                Speaks English
+                            </span>
+<span class="px-3 py-1 bg-surface-container-high text-on-surface-variant rounded-full font-caption text-caption">
+                                Speaks Hokkien
+                            </span>
+</div>
+<!-- Interests/Evidence -->
+<div class="w-full border-t border-outline-variant pt-6 mt-2">
+<h3 class="font-label-lg text-label-lg text-on-surface mb-4 text-left">Interests</h3>
+<div class="flex gap-4 justify-center">
+<div class="flex flex-col items-center gap-1">
+<div class="w-12 h-12 rounded-full bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">photo_camera</span>
+</div>
+<span class="font-caption text-caption text-on-surface-variant">Photography</span>
+</div>
+<div class="flex flex-col items-center gap-1">
+<div class="w-12 h-12 rounded-full bg-surface-container-low flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined">history_edu</span>
+</div>
+<span class="font-caption text-caption text-on-surface-variant">History</span>
+</div>
+<div class="flex flex-col items-center gap-1">
+<div class="w-12 h-12 rounded-full bg-surface-container-low flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined">directions_car</span>
+</div>
+<span class="font-caption text-caption text-on-surface-variant">Transport</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Community Connections -->
+<div class="bg-surface rounded-24 p-6 shadow-tactile border border-outline-variant">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">group</span>
+                            Connections
+                        </h3>
+<div class="flex flex-col gap-4">
+<!-- Connection Item -->
+<div class="flex items-center gap-4 p-3 rounded-xl hover:bg-surface-container-low transition-colors cursor-pointer border border-transparent hover:border-outline-variant">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-secondary-container shrink-0">
+<img class="w-full h-full object-cover" data-alt="A small circular portrait of an elderly Asian woman, Mdm Wong, smiling gently. Soft lighting, modern aesthetic, tactile cream background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuHUqWlQ0GPMzrzuPzpV_7Mty9EXafYZaMHWGYRzEBRz_iG8wcqmw-1DAkkigKVALsStQ_PwxZvYrb-VipF6vSiRUvlzp23XRcwFyKsBlzx59uuqbBom0PC_E8lZ1qK9ttlMo4rmcJz2X8__vnqWwmPLeovxsPGQNyygB9wbUYpomK8OyuucGEBSloDhxOL2R5Jpu8F2K2joBOb80Dwqy3iSXd0fIpp8RM2OuikuJV_apKR4AY480G4cqESByr2aUOKeuHuZvE8DiA"/>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg text-on-surface">Mdm Wong</h4>
+<p class="font-caption text-caption text-on-surface-variant">Also grew up in Geylang</p>
+</div>
+</div>
+<!-- Connection Item -->
+<div class="flex items-center gap-4 p-3 rounded-xl hover:bg-surface-container-low transition-colors cursor-pointer border border-transparent hover:border-outline-variant">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-tertiary-container shrink-0">
+<img class="w-full h-full object-cover" data-alt="A small circular portrait of an elderly Asian man, Mr Lim, wearing reading glasses. Soft lighting, modern aesthetic, tactile cream background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_VQpAqXiaE6laO1pZU-Dju6gF1dkzr3mN2Opxd7STE_4GaXtaK69Cj903dK8bgDjUfRi42g_WUPeQUCOYuc1i16gv7eePyPGSMM8j0IZyRLZSmV4rfvajIp0n5UQJpTKUDY5q6Xf_A2a4UjS9aV5WIt07BST_cze2nUpfu16pfJ8t6bKTYT9cB1IBZU8MJEUvgoNCJ-nbmu5B2vdS-O8ryhK34_jQk19VUSvoeaBG_b74GFRLuqEjo8Usa5VKEHgZfLk7E0XSsYL0"/>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg text-on-surface">Mr. Lim</h4>
+<p class="font-caption text-caption text-on-surface-variant">Fellow Photography Enthusiast</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Stories & Timeline -->
+<div class="md:col-span-8 flex flex-col gap-gutter">
+<!-- Life Stories Section -->
+<section>
+<div class="flex justify-between items-end mb-6">
+<h2 class="font-display-lg-mobile md:font-headline-lg text-on-surface">Life Stories</h2>
+<button class="text-primary font-label-lg text-label-lg flex items-center gap-1 hover:underline">
+                                View Archive <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Story Card 1 -->
+<div class="bg-surface rounded-24 overflow-hidden shadow-tactile border border-outline-variant flex flex-col group cursor-pointer hover:-translate-y-1 transition-transform duration-300">
+<div class="h-48 w-full relative overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A vintage-style photograph showing an old yellow top taxi parked near the old Changi Airport terminal in the 1980s. Sepia toned, nostalgic mood, soft grain. High contrast, cinematic lighting suitable for a memory card." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIGqRSMRjrAAsAT4G4H3q8f5bC3ND2KskAr_sPY_1WvXJC0jD1-V8P2QoyoOCL-UDyGbrRfrWzOjpdhW_QQ3tzKu-Bt7khGpgBVGNiG5LOw2G1ZTm7myPaykxsMH1ZxyqoF1GPf1TkKGreObNSrnadMucJmBUBN_Kw4A3ryTgJeD8szPiSjLZTD4c2Zi7CXDOG-P4-5EQSQICJGem8-XAGXYWJFDCVXml5StFSvinbfXLRcQ3zk9Zp0Y5ntl6wTgofWnHrB8w_27Mo"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/60 to-transparent"></div>
+<div class="absolute bottom-4 left-4 right-4">
+<span class="px-2 py-1 bg-surface/80 backdrop-blur-sm text-on-surface rounded font-caption text-caption mb-2 inline-block">1982</span>
+<h3 class="font-headline-md text-headline-md text-on-primary">Driving at Changi Airport</h3>
+</div>
+</div>
+<div class="p-6">
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-3">
+                                        "The airport was brand new then. I remember the smell of the fresh tarmac and the excitement of passengers. Waiting in the taxi queue felt like being part of something huge..."
+                                    </p>
+</div>
+</div>
+<!-- Story Card 2 -->
+<div class="bg-surface rounded-24 overflow-hidden shadow-tactile border border-outline-variant flex flex-col group cursor-pointer hover:-translate-y-1 transition-transform duration-300">
+<div class="h-48 w-full relative overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A close-up shot of an old, classic analog camera (like a Leica or Canon AE-1) resting on a wooden table with scattered black and white printed photos. Warm, soft side lighting, nostalgic and tactile aesthetic, evoking memories of the 1970s." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYAWNXUVd2W1paLXoeDDBbDX-Q6B-Rf97Eva143XZIrnc6J4krBKXiueJzDnfDrMgoSWRq0_NY_c5xcBgY_SnsPlMeNF2C7yz-hVOmjAKgf_AUXo3vhfPwyumD3n-VKJLMvx95a6WG5AmXt_UQWMCMSOPXtdUGdPhbq73amIwMdPWucqXTQGg-tpAV6cRQYUrCNVJ99KqFmIut0F02lXcRIU0H9SfB-PsJf5FObZkTvsLXVPCxJmTDDFl_HOkvOov8ZL9mlxTlf3eQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/60 to-transparent"></div>
+<div class="absolute bottom-4 left-4 right-4">
+<span class="px-2 py-1 bg-surface/80 backdrop-blur-sm text-on-surface rounded font-caption text-caption mb-2 inline-block">1970s</span>
+<h3 class="font-headline-md text-headline-md text-on-primary">Photography in the 70s</h3>
+</div>
+</div>
+<div class="p-6">
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-3">
+                                        "Film was expensive. You couldn't just snap a hundred pictures. Every click of the shutter had to count. I used to wander around Chinatown looking for the perfect shot."
+                                    </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Memory Timeline Section -->
+<section class="mt-8">
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-on-surface mb-8">Memory Timeline</h2>
+<div class="relative pl-6 md:pl-10 border-l-2 border-outline-variant ml-4 md:ml-6 flex flex-col gap-10">
+<!-- Timeline Item: Friday -->
+<div class="relative">
+<!-- Dot -->
+<div class="absolute -left-[35px] md:-left-[51px] top-1 w-6 h-6 rounded-full bg-primary-container border-4 border-surface shadow-sm"></div>
+<div class="flex flex-col gap-2">
+<div class="flex items-center gap-3">
+<h4 class="font-label-lg text-label-lg text-on-surface">Friday</h4>
+<span class="font-caption text-caption text-on-surface-variant">Shared a new photo</span>
+</div>
+<div class="bg-surface rounded-xl p-4 shadow-sm border border-surface-container-high max-w-md">
+<p class="font-body-md text-body-md text-on-surface-variant italic">"Found this old ticket stub from the Capitol Theatre. Ah, the memories..."</p>
+</div>
+</div>
+</div>
+<!-- Timeline Item: Wednesday -->
+<div class="relative">
+<!-- Dot -->
+<div class="absolute -left-[35px] md:-left-[51px] top-1 w-6 h-6 rounded-full bg-secondary-container border-4 border-surface shadow-sm"></div>
+<div class="flex flex-col gap-2">
+<div class="flex items-center gap-3">
+<h4 class="font-label-lg text-label-lg text-on-surface">Wednesday</h4>
+<span class="font-caption text-caption text-on-surface-variant">Attended session</span>
+</div>
+<div class="bg-surface rounded-xl p-4 shadow-sm border border-surface-container-high max-w-md flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined">coffee</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Morning Kopi Chat at the void deck.</p>
+</div>
+</div>
+</div>
+<!-- Timeline Item: Monday -->
+<div class="relative pb-4">
+<!-- Dot -->
+<div class="absolute -left-[35px] md:-left-[51px] top-1 w-6 h-6 rounded-full bg-tertiary-container border-4 border-surface shadow-sm"></div>
+<div class="flex flex-col gap-2">
+<div class="flex items-center gap-3">
+<h4 class="font-label-lg text-label-lg text-on-surface">Monday</h4>
+<span class="font-caption text-caption text-on-surface-variant">Added a voice note</span>
+</div>
+<div class="bg-surface rounded-xl p-4 shadow-sm border border-surface-container-high max-w-md flex items-center justify-between cursor-pointer hover:bg-surface-container-low transition-colors">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface">Hokkien Rhyme</span>
+<span class="font-caption text-caption text-on-surface-variant">0:45</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline">graphic_eq</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</div>
+<div class="h-24 md:h-8 w-full"></div> <!-- Spacer for mobile nav clearance if needed, though side nav is fixed -->
+</div>
+</main>
+</body></html>

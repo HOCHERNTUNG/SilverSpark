@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Today's Community Spark - TV Display</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-tertiary": "#ffffff",
+                      "on-primary-fixed-variant": "#653e00",
+                      "tertiary-fixed": "#f8dcdc",
+                      "on-tertiary-fixed-variant": "#554243",
+                      "outline-variant": "#d8c3ad",
+                      "primary-container": "#f59e0b",
+                      "on-secondary-fixed-variant": "#294e3f",
+                      "on-surface-variant": "#534434",
+                      "on-error-container": "#93000a",
+                      "on-primary": "#ffffff",
+                      "surface-dim": "#d0dbed",
+                      "primary-fixed-dim": "#ffb95f",
+                      "on-tertiary-container": "#513f3f",
+                      "inverse-on-surface": "#eaf1ff",
+                      "surface-container": "#e6eeff",
+                      "on-secondary": "#ffffff",
+                      "on-error": "#ffffff",
+                      "surface-tint": "#855300",
+                      "on-tertiary-fixed": "#261818",
+                      "surface-bright": "#f8f9ff",
+                      "tertiary": "#6e595a",
+                      "tertiary-container": "#c4abab",
+                      "background": "#f8f9ff",
+                      "inverse-primary": "#ffb95f",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-variant": "#d9e3f6",
+                      "secondary-container": "#c3ecd7",
+                      "primary-fixed": "#ffddb8",
+                      "surface-container-high": "#dee9fc",
+                      "on-secondary-container": "#476c5b",
+                      "outline": "#867461",
+                      "surface-container-highest": "#d9e3f6",
+                      "secondary-fixed": "#c3ecd7",
+                      "on-primary-container": "#613b00",
+                      "surface-container-low": "#eff4ff",
+                      "error": "#ba1a1a",
+                      "error-container": "#ffdad6",
+                      "on-primary-fixed": "#2a1700",
+                      "secondary": "#416656",
+                      "on-surface": "#121c2a",
+                      "tertiary-fixed-dim": "#dbc0c0",
+                      "surface": "#f8f9ff",
+                      "inverse-surface": "#27313f",
+                      "primary": "#855300",
+                      "on-secondary-fixed": "#002115",
+                      "on-background": "#121c2a",
+                      "secondary-fixed-dim": "#a8cfbc"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "sm": "12px",
+                      "gutter": "24px",
+                      "container-max": "1200px",
+                      "xs": "4px",
+                      "xl": "64px",
+                      "base": "8px",
+                      "lg": "40px",
+                      "md": "24px"
+              },
+              "fontFamily": {
+                      "caption": [
+                              "Inter"
+                      ],
+                      "label-lg": [
+                              "Inter"
+                      ],
+                      "display-lg-mobile": [
+                              "Inter"
+                      ],
+                      "display-lg": [
+                              "Inter"
+                      ],
+                      "headline-lg-mobile": [
+                              "Inter"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "headline-md": [
+                              "Inter"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "headline-lg": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "caption": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "label-lg": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "letterSpacing": "0.02em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "display-lg-mobile": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "display-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "56px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg": [
+                              "20px",
+                              {
+                                      "lineHeight": "30px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-md": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "600"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+<style>
+        /* Calm Motion Animations */
+        @keyframes subtlePan {
+            0% { transform: scale(1.05) translate(0, 0); }
+            50% { transform: scale(1.05) translate(-1%, -1%); }
+            100% { transform: scale(1.05) translate(0, 0); }
+        }
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        .animate-pan {
+            animation: subtlePan 30s ease-in-out infinite;
+        }
+        .animate-gradient {
+            background-size: 200% 200%;
+            animation: gradientShift 15s ease infinite;
+        }
+        /* Custom Brand Shadow & Radius to supplement config limits for TV size */
+        .brand-shadow {
+            box-shadow: 0 10px 40px -10px rgba(0, 0, 0, 0.15), 0 0 0 1px rgba(216, 195, 173, 0.3); /* 1px outline-variant border equivalent */
+        }
+        .brand-radius-tv {
+            border-radius: 32px; /* Emphasizing the 24px+ pillowy rule for massive screens */
+        }
+    </style>
+</head>
+<body class="bg-surface-bright m-0 p-0 h-screen w-screen overflow-hidden text-on-surface">
+<!-- Background Layer: Calm Gradient (Sage & Gold hints via Theme Colors) -->
+<div class="absolute inset-0 z-0 animate-gradient" style="background-image: linear-gradient(120deg, #f8f9ff 0%, #eaf1ff 50%, #f8f9ff 100%);">
+</div>
+<!-- Main TV Display Content Canvas -->
+<main class="relative z-10 w-full h-full flex items-center justify-center p-xl">
+<!-- Today's Spark Card (Full-width structural vehicle) -->
+<article class="bg-surface brand-shadow brand-radius-tv w-full max-w-[1600px] h-full max-h-[900px] flex overflow-hidden relative">
+<!-- Left: Hero Image Section -->
+<div class="w-1/2 h-full relative overflow-hidden bg-surface-variant">
+<img class="w-full h-full object-cover animate-pan origin-center opacity-90" data-alt="A nostalgic, high-quality archival photograph of 1960s Singapore, featuring a traditional trishaw parked on a bustling sunlit street. The image should evoke a warm, sentimental feeling suitable for senior reminiscence. The visual style should be slightly color-graded with warm golden tones to emphasize its historical nature, while remaining sharp and clear for a large TV display. The setting is vibrant yet calm, capturing a pristine moment of community life." data-location="Singapore" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBH2h0jTeyBAT2yVO-u5yUx1igvzfm0TKcVIATkhiJ_xRi9K_YjghVEQNuHOmIyj3LCeJhSkQg--kB2zKEnbb3GwNHWdXunVEDIFPSNKW4zqijnco7rQ058eJ7w5xBMfHxSNtT7SZKVIAgJovUOkpxFCFlvQrlzQi9N588SyieRll6wTQqPLJ5z4wNe8y0nA0FsRCeyp-abcw7J7w6h5jNwgE0FbI9xrd6GYZ8BKkZlmAg2fQDnbFL88QoATNA1xkdm2U8ERRFcaZNj"/>
+<!-- Ambient overlay to ensure it blends softly -->
+<div class="absolute inset-0 bg-gradient-to-r from-transparent to-surface/80 mix-blend-overlay pointer-events-none"></div>
+</div>
+<!-- Right: Content Section -->
+<div class="w-1/2 h-full flex flex-col justify-center px-[80px] py-[60px] bg-surface relative z-20">
+<!-- Headline (Anchor) -->
+<header class="mb-lg">
+<div class="inline-flex items-center gap-sm px-md py-sm bg-primary-fixed rounded-full mb-md">
+<span class="material-symbols-outlined text-on-primary-fixed" style="font-variation-settings: 'FILL' 1;">auto_stories</span>
+<h2 class="font-label-lg text-label-lg text-on-primary-fixed uppercase tracking-widest">Today's Community Spark</h2>
+</div>
+</header>
+<!-- Primary Prompt (Huge Typography, High Contrast) -->
+<div class="mb-xl">
+<h1 class="font-display-lg text-display-lg text-on-surface leading-tight" style="font-size: 72px; line-height: 84px;">
+                        What was your favorite childhood snack?
+                    </h1>
+</div>
+<!-- Subtext & Call to Action (Calm, encouraging) -->
+<div class="mt-auto border-t border-outline-variant/30 pt-lg flex items-center gap-md">
+<div class="w-16 h-16 rounded-full bg-secondary-container flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-on-secondary-container" style="font-size: 32px;">forum</span>
+</div>
+<p class="font-headline-lg text-headline-lg text-on-surface-variant">
+                        Share your story with a friend today.
+                    </p>
+</div>
+</div>
+</article>
+</main>
+</body></html>

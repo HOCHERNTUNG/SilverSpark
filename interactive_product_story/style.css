@@ -1,0 +1,383 @@
+/* SilverSpark — Interactive Product Story Design System & Editorial CSS */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  --bg-warm-white: #f8f9ff;
+  --bg-light-grey: #eff4ff;
+  --bg-dark-slate: #0b0f17;
+  
+  --text-charcoal: #121c2a;
+  --text-muted: #534434;
+  --text-light: #f8fafc;
+  
+  --gold-warm: #f4b400;
+  --gold-deep: #855300;
+  --gold-glow: rgba(244, 180, 0, 0.35);
+  
+  --sage-green: #416656;
+  --terracotta: #6e595a;
+  --border-subtle: #d8c3ad;
+
+  --font-heading: 'Outfit', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 36px;
+  --radius-full: 9999px;
+  
+  --shadow-soft: 0 20px 40px rgba(18, 28, 42, 0.06);
+  --shadow-glow: 0 0 35px rgba(244, 180, 0, 0.3);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  width: 100vw;
+  height: 100vh;
+  overflow-x: hidden;
+  font-family: var(--font-body);
+  background-color: var(--bg-warm-white);
+  color: var(--text-charcoal);
+  line-height: 1.5;
+  user-select: none;
+  -webkit-font-smoothing: antialiased;
+  scroll-behavior: smooth;
+}
+
+/* Floating Quiet Header */
+.header-story-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  padding: 24px 48px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(248, 249, 255, 0.85);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.story-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-heading);
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--gold-deep);
+  text-decoration: none;
+}
+
+.spark-dot-live {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--gold-warm);
+  box-shadow: 0 0 14px var(--gold-warm);
+  animation: pulse-spark 2.5s infinite ease-in-out;
+}
+
+.story-progress-indicator {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.progress-pill {
+  background: var(--bg-light-grey);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-muted);
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.progress-pill.active, .progress-pill:hover {
+  background: var(--gold-warm);
+  color: var(--text-charcoal);
+  border-color: var(--gold-warm);
+  font-weight: 700;
+  box-shadow: 0 4px 12px rgba(244, 180, 0, 0.3);
+}
+
+/* Full Viewport Canvas Container */
+.story-viewport-canvas {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#singapore-graph-canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+/* Story Section Viewports */
+.story-narrative-section {
+  position: absolute;
+  width: 90%;
+  max-width: 1100px;
+  z-index: 10;
+  opacity: 0;
+  transform: translateY(30px) scale(0.97);
+  pointer-events: none;
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+  text-align: center;
+}
+
+.story-narrative-section.active {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  pointer-events: auto;
+}
+
+/* Editorial Headlines (Apple / Stripe / Notion Style) */
+.headline-hero-huge {
+  font-family: var(--font-heading);
+  font-size: 64px;
+  font-weight: 800;
+  line-height: 1.12;
+  color: var(--text-charcoal);
+  letter-spacing: -0.03em;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.headline-sub-gold {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--gold-deep);
+  margin-top: 20px;
+}
+
+/* SECTION 2: Invisible Community Seniors */
+.seniors-node-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin-top: 40px;
+}
+
+.senior-card-node {
+  background: var(--bg-warm-white);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 32px 20px;
+  text-align: center;
+  position: relative;
+  cursor: pointer;
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: var(--shadow-soft);
+}
+
+.senior-card-node:hover {
+  border-color: var(--gold-warm);
+  background: #FFFDF5;
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-glow);
+}
+
+.avatar-circle-node {
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  background: var(--bg-light-grey);
+  border: 2px solid var(--border-subtle);
+  margin: 0 auto 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--text-charcoal);
+  transition: all 0.3s ease;
+}
+
+.senior-card-node:hover .avatar-circle-node {
+  border-color: var(--gold-warm);
+  color: var(--gold-deep);
+  box-shadow: 0 0 16px var(--gold-glow);
+}
+
+.floating-details-popup {
+  position: absolute;
+  bottom: -18px;
+  left: 50%;
+  transform: translateX(-50%) translateY(8px);
+  background: var(--text-charcoal);
+  color: #FFFFFF;
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+  opacity: 0;
+  transition: all 0.35s ease;
+  pointer-events: none;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.senior-card-node:hover .floating-details-popup {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+/* SECTION 3: Speech to Semantic Tags */
+.capture-flow-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-xl);
+  padding: 44px;
+  max-width: 860px;
+  margin: 0 auto;
+  box-shadow: var(--shadow-soft);
+}
+
+.speech-bubble-sample {
+  background: var(--bg-light-grey);
+  border: 1px solid var(--border-subtle);
+  border-radius: 24px;
+  padding: 24px 36px;
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--text-charcoal);
+  font-style: italic;
+  margin-bottom: 28px;
+}
+
+.semantic-tokens-row {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.semantic-token {
+  background: rgba(244, 180, 0, 0.15);
+  border: 1px solid var(--gold-warm);
+  color: var(--gold-deep);
+  padding: 8px 20px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 700;
+  animation: float-token 3s infinite ease-in-out;
+}
+
+/* SECTION 5: Reasoning Flow */
+.reasoning-loop-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 36px;
+  background: var(--bg-light-grey);
+  padding: 28px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-subtle);
+}
+
+.loop-step-chip {
+  background: #FFFFFF;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 16px 20px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-charcoal);
+  box-shadow: var(--shadow-soft);
+}
+
+/* SECTION 6: Dashboard Peek Card */
+.mock-dashboard-preview {
+  background: #FFFFFF;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-xl);
+  padding: 36px;
+  margin-top: 24px;
+  box-shadow: var(--shadow-soft);
+}
+
+/* SECTION 7: Community Growth Timeline */
+.growth-timeline-card {
+  background: var(--bg-light-grey);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-xl);
+  padding: 36px;
+  margin-top: 24px;
+}
+
+.timeline-range-input {
+  width: 100%;
+  accent-color: var(--gold-warm);
+  margin: 20px 0;
+  cursor: pointer;
+}
+
+/* Bottom Stepper Controls */
+.bottom-story-controls {
+  position: fixed;
+  bottom: 28px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(20px);
+  padding: 8px 24px;
+  border-radius: 40px;
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-soft);
+}
+
+.btn-story-arrow {
+  background: var(--bg-light-grey);
+  color: var(--text-charcoal);
+  border: 1px solid var(--border-subtle);
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-weight: 800;
+  transition: all 0.2s ease;
+}
+
+.btn-story-arrow:hover {
+  background: var(--gold-warm);
+  color: var(--text-charcoal);
+  border-color: var(--gold-warm);
+}
+
+@keyframes pulse-spark {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.35); opacity: 0.7; }
+}
+
+@keyframes float-token {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}

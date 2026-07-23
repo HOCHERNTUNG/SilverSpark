@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SilverSpark @ Bukit Merah - Conversation Spark</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed-variant": "#653e00",
+                        "tertiary-fixed": "#f8dcdc",
+                        "on-tertiary-fixed-variant": "#554243",
+                        "outline-variant": "#d8c3ad",
+                        "primary-container": "#f59e0b",
+                        "on-secondary-fixed-variant": "#294e3f",
+                        "on-surface-variant": "#534434",
+                        "on-error-container": "#93000a",
+                        "on-primary": "#ffffff",
+                        "surface-dim": "#d0dbed",
+                        "primary-fixed-dim": "#ffb95f",
+                        "on-tertiary-container": "#513f3f",
+                        "inverse-on-surface": "#eaf1ff",
+                        "surface-container": "#e6eeff",
+                        "on-secondary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "surface-tint": "#855300",
+                        "on-tertiary-fixed": "#261818",
+                        "surface-bright": "#f8f9ff",
+                        "tertiary": "#6e595a",
+                        "tertiary-container": "#c4abab",
+                        "background": "#f8f9ff",
+                        "inverse-primary": "#ffb95f",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-variant": "#d9e3f6",
+                        "secondary-container": "#c3ecd7",
+                        "primary-fixed": "#ffddb8",
+                        "surface-container-high": "#dee9fc",
+                        "on-secondary-container": "#476c5b",
+                        "outline": "#867461",
+                        "surface-container-highest": "#d9e3f6",
+                        "secondary-fixed": "#c3ecd7",
+                        "on-primary-container": "#613b00",
+                        "surface-container-low": "#eff4ff",
+                        "error": "#ba1a1a",
+                        "error-container": "#ffdad6",
+                        "on-primary-fixed": "#2a1700",
+                        "secondary": "#416656",
+                        "on-surface": "#121c2a",
+                        "tertiary-fixed-dim": "#dbc0c0",
+                        "surface": "#f8f9ff",
+                        "inverse-surface": "#27313f",
+                        "primary": "#855300",
+                        "on-secondary-fixed": "#002115",
+                        "on-background": "#121c2a",
+                        "secondary-fixed-dim": "#a8cfbc"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "sm": "12px",
+                        "gutter": "24px",
+                        "container-max": "1200px",
+                        "xs": "4px",
+                        "xl": "64px",
+                        "base": "8px",
+                        "lg": "40px",
+                        "md": "24px"
+                    },
+                    "fontFamily": {
+                        "caption": ["Inter"],
+                        "label-lg": ["Inter"],
+                        "display-lg-mobile": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "caption": ["14px", { "lineHeight": "20px", "fontWeight": "500" }],
+                        "label-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+                        "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-lg": ["20px", { "lineHeight": "30px", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-md": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .shadow-ambient {
+            box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.05), 0 4px 10px -5px rgba(0, 0, 0, 0.02);
+        }
+        .bg-golden-gradient {
+            background: linear-gradient(135deg, #fffcf5 0%, #fef3c7 100%);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col font-body-md text-body-md antialiased">
+<!-- Top Navigation Bar -->
+<header class="bg-surface shadow-sm docked full-width top-0 z-50">
+<div class="flex justify-between items-center w-full px-gutter h-xl max-w-container-max mx-auto">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1; font-size: 32px;">volunteer_activism</span>
+<span class="font-headline-md text-headline-md font-bold text-primary">SilverSpark @ Bukit Merah</span>
+</div>
+<div class="flex items-center gap-md">
+<button class="text-on-surface-variant hover:bg-surface-container-low transition-colors p-sm rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="bg-primary-container text-on-primary-container font-label-lg text-label-lg py-sm px-md rounded-full hover:brightness-95 transition-all shadow-sm">
+                    Capture Story
+                </button>
+<div class="w-10 h-10 rounded-full bg-surface-variant overflow-hidden border border-outline-variant">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="A small, circular avatar portrait of an elderly Asian user smiling warmly. The lighting is soft and natural, emphasizing dignity and approachability. The image style is a high-quality photograph typical of a modern community platform profile picture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMYWfYbbt1_PXx87BD7JGe-fVW-EE8OdxcQXd_2wPecP5PxbRbBGiX4UqruUWs9p1D78Wzs8GKH91aPhZrxXDTd-tu_sVRQJbsD_SFn9gmOuOxRM_omH0E3WdQFyOEkv82nwZErEShncUCdMhODU_50Mi2sCt2ZAmTyRbiSMoaQzjMB_2BbmcAQy-MabI5wW0MdNVnVW7cctEni6sGgo-Gc9U0jCliWmBfSBCKSpuZO3dvCMUZIrIxNzT6-GptyDET_Rv4_aBS4q_a"/>
+</div>
+</div>
+</div>
+</header>
+<div class="flex flex-1 max-w-container-max mx-auto w-full">
+<!-- Side Navigation -->
+<nav class="hidden md:flex flex-col h-full py-md px-sm border-r border-outline-variant bg-surface-container-low w-[240px] sticky top-[64px]" style="height: calc(100vh - 64px);">
+<div class="mb-xl px-sm">
+<h2 class="font-headline-md text-headline-md font-bold text-primary">SilverSpark</h2>
+<p class="font-caption text-caption text-on-surface-variant">Community Memory</p>
+</div>
+<ul class="flex flex-col gap-sm flex-1">
+<li>
+<a class="flex items-center gap-sm px-md py-sm rounded-lg text-on-surface-variant hover:text-primary transition-all hover:bg-surface-container-highest" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-label-lg text-label-lg">Dashboard</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-sm px-md py-sm rounded-lg text-on-surface-variant hover:text-primary transition-all hover:bg-surface-container-highest" href="#">
+<span class="material-symbols-outlined">auto_stories</span>
+<span class="font-label-lg text-label-lg">Community Memory</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-sm px-md py-sm rounded-lg text-on-surface-variant hover:text-primary transition-all hover:bg-surface-container-highest" href="#">
+<span class="material-symbols-outlined">add_circle</span>
+<span class="font-label-lg text-label-lg">Capture</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-sm px-md py-sm rounded-lg text-primary font-bold bg-surface-container-highest active:scale-98 transition-transform" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">analytics</span>
+<span class="font-label-lg text-label-lg">Insights</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-sm px-md py-sm rounded-lg text-on-surface-variant hover:text-primary transition-all hover:bg-surface-container-highest" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-label-lg text-label-lg">Settings</span>
+</a>
+</li>
+</ul>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-1 p-gutter bg-golden-gradient relative min-h-full">
+<!-- Breadcrumb -->
+<div class="mb-md flex items-center gap-xs text-on-surface-variant font-caption text-caption">
+<a class="hover:text-primary transition-colors" href="#">Insights</a>
+<span class="material-symbols-outlined" style="font-size: 16px;">chevron_right</span>
+<span class="text-on-surface">Conversation Spark</span>
+</div>
+<div class="max-w-[800px] mx-auto mt-lg">
+<!-- Main Connection Card -->
+<article class="bg-surface rounded-xl shadow-ambient border border-outline-variant overflow-hidden">
+<!-- Header Area -->
+<div class="p-gutter border-b border-surface-variant bg-surface-bright flex flex-col md:flex-row justify-between items-start md:items-center gap-md">
+<div>
+<div class="flex items-center gap-sm mb-xs">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">stars</span>
+<span class="font-label-lg text-label-lg text-primary uppercase tracking-wider text-sm">Today's Connection</span>
+</div>
+<h1 class="font-display-lg-mobile md:font-display-lg text-on-surface">Uncle Tan &amp; Mdm Lee</h1>
+</div>
+<!-- Confidence Meter -->
+<div class="flex items-center gap-sm bg-secondary-container text-on-secondary-container px-md py-sm rounded-full">
+<span class="material-symbols-outlined">psychology</span>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg">94% Match</span>
+<span class="font-caption text-caption text-on-secondary-container opacity-80" style="font-size: 12px;">Thematic Alignment</span>
+</div>
+</div>
+</div>
+<!-- Content Body -->
+<div class="p-gutter grid grid-cols-1 md:grid-cols-2 gap-xl">
+<!-- Left Column: The "Why" -->
+<div class="space-y-md">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-sm flex items-center gap-sm">
+<span class="material-symbols-outlined text-secondary">link</span>
+                                    Shared History
+                                </h3>
+<div class="bg-surface-container-low p-md rounded-lg border border-surface-variant">
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                                        Both mention the 1970s Red Bus system.
+                                    </p>
+<p class="mt-sm font-body-md text-body-md text-on-surface-variant opacity-80">
+                                        Our analysis indicates a strong emotional resonance around public transport experiences in the early 70s, specifically mentioning the heat, the conductors, and the route through old Chinatown.
+                                    </p>
+</div>
+</div>
+<!-- Profiles -->
+<div class="flex flex-col gap-sm">
+<div class="flex items-center gap-md p-sm bg-surface-bright rounded-lg border border-surface-variant">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-surface-variant shrink-0">
+<img alt="Uncle Tan" class="w-full h-full object-cover" data-alt="A portrait of an elderly Singaporean man (Uncle Tan), smiling, wearing a simple collared shirt. Soft, warm lighting, approachable and dignified." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCv-eROYlRW5ru_C60vZhgMI0zSjQQ4MA8eTtEKe6TM-5euy1cFranNilZ1ALIro3K8ekszN4Qa1707YVVIheC03UVGMkK13lEJL1Bqn_mrOvq5NU3XnkpH6uwsqyPzqSVjMTWicMOVkgSdYMpwdAbjwPZIkLce6irJnS9Pp94m4DR0TINMB99bnmsGdHcxyLGpypZynzkc4x1Y1XmD4yTZdI7ZG_MDZbTVBa5URQSbLnXPIIZc3b4bzGPn9gemDoBhZ1qXIj_0-OzO"/>
+</div>
+<div>
+<div class="font-label-lg text-label-lg text-on-surface">Uncle Tan</div>
+<div class="font-caption text-caption text-on-surface-variant">Former Bus Driver (SBS)</div>
+</div>
+</div>
+<div class="flex items-center gap-md p-sm bg-surface-bright rounded-lg border border-surface-variant">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-surface-variant shrink-0">
+<img alt="Mdm Lee" class="w-full h-full object-cover" data-alt="A portrait of an elderly Singaporean woman (Mdm Lee), looking thoughtful but happy, wearing a traditional floral blouse. Soft, warm lighting, dignified and warm aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHXpwQUm8hjePQEEMV9lRQ5Hc-FgJzMHSk2c_Tafrc3vb_PEneyruPRVrK66by6PvwgOm714MydOwxKWvMl96CB0jwoWOfCRkkhAlH6hSncmPH0xpDIR2ZWYkxau57grqyNYb5gcoci1T47LAJoXOTQFHRsPWVekUzvGOQb845dlzx8HbA9ka6eASwxf_MErLCoLmTx-ZQfsD_pNOoQYjj1tFPwGSRgOKzz8zoz03DrIj6b1h0XjdODla0AgBckHwwxxD9yeyPKeKg"/>
+</div>
+<div>
+<div class="font-label-lg text-label-lg text-on-surface">Mdm Lee</div>
+<div class="font-caption text-caption text-on-surface-variant">Frequent Commuter to Central Market</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Actionable Prompt -->
+<div class="space-y-md">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-sm flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary">chat_bubble</span>
+                                    Suggested Prompt
+                                </h3>
+<div class="bg-primary-fixed p-md rounded-lg border border-primary-fixed-dim relative">
+<!-- Decorative quotation mark -->
+<span class="material-symbols-outlined absolute top-sm right-sm text-primary opacity-20" style="font-size: 48px;">format_quote</span>
+<p class="font-body-lg text-body-lg text-on-primary-fixed relative z-10 font-medium">
+                                        "Ask Uncle Tan about his first route as a driver, and Mdm Lee about her commute to the market."
+                                    </p>
+<div class="mt-md flex gap-sm">
+<button class="flex items-center gap-xs px-sm py-xs bg-surface/50 rounded-full hover:bg-surface transition-colors font-caption text-caption text-on-primary-fixed border border-primary/20">
+<span class="material-symbols-outlined" style="font-size: 16px;">content_copy</span>
+                                            Copy
+                                        </button>
+<button class="flex items-center gap-xs px-sm py-xs bg-surface/50 rounded-full hover:bg-surface transition-colors font-caption text-caption text-on-primary-fixed border border-primary/20">
+<span class="material-symbols-outlined" style="font-size: 16px;">edit</span>
+                                            Edit
+                                        </button>
+</div>
+</div>
+</div>
+<!-- Facilitator Notes Input (Optional) -->
+<div class="mt-lg">
+<label class="font-label-lg text-label-lg text-on-surface-variant block mb-sm">Facilitator Notes (Optional)</label>
+<textarea class="w-full min-h-[100px] p-md rounded-lg border border-outline-variant bg-surface focus:border-primary focus:ring-1 focus:ring-primary transition-all resize-none font-body-md text-body-md text-on-surface" placeholder="Jot down any specific reactions or nuances during the conversation..."></textarea>
+</div>
+</div>
+</div>
+<!-- Footer Action -->
+<div class="p-gutter bg-surface-container-lowest border-t border-surface-variant flex justify-end gap-md">
+<button class="px-xl py-sm rounded-lg border border-outline-variant text-on-surface-variant font-label-lg text-label-lg hover:bg-surface-container-low transition-colors h-[56px]">
+                            Skip for Now
+                        </button>
+<button class="px-xl py-sm rounded-lg bg-primary-container text-on-primary-container font-label-lg text-label-lg hover:brightness-95 transition-all shadow-sm flex items-center gap-sm h-[56px]">
+<span class="material-symbols-outlined">check_circle</span>
+                            Mark as Completed
+                        </button>
+</div>
+</article>
+</div>
+</main>
+</div>
+</body></html>

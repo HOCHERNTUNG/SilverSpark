@@ -1,0 +1,242 @@
+Total pages: 17
+
+=== SLIDE 1 ===
+Team Members:1.Teo Wei Ye (INNOVA)2.Ong Zi Xuan (INNOVA)3.Woon Cheng Tat (Wen ZhengDa)(INNOVA)4.Ho ChernTung (INNOVA)5.Tan Xing Hua6.Nur Raudahtul Insyirah Binte Ridwan7.Beryl Lim Sonyu
+Title: Revealing Invisible Community Connections
+
+=== SLIDE 2 ===
+Design ChallengeDesign ChallengeDesign ChallengeDesign Challenge
+O f f i c i a l  C h a l l e n g e :  S o c i a l  i s o l a t i o n  a n d  l o w  e n g a g e m e n t  a m o n g  s e l e c t  g r o u p s  o f  s e n i o r s  i n  A A C s .
+I n i t i a l  A s s u m p t i o n :  W h e n  w e  f i r s t  v i s i t e d ,  w e  t h o u g h t :  ' W e ' l l  j u s t  i n v e n t  a n o t h e r  a c t i v i t y  t h a t
+i m p r o v e  t h e  p a r t i c i p a t i o n ! '
+K e y  I n s i g h t s :  T h r o u g h  o u r  o b s e r v a t i o n ,  A A C  s t a f f  m a n a g e  a  1 : 7  s t a f f - t o - s e n i o r  r a t i o  w h i l e
+j u g g l i n g  a d m i n i s t r a t i v e  a n d  o p e r a t i o n a l  w o r k .
+R e f r a m e d  P r o b l e m :  T h e  i s s u e  i s n ' t  a  l a c k  o f  a c t i v i t i e s  — a d d i n g  m o r e  c r e a t e s  a n  e n d l e s s  l o o p
+i n s t e a d  o f  s o l v i n g  t h e  r o o t  c a u s e .
+
+=== SLIDE 3 ===
+Observations & FindingsObservations & Findings  Observations & FindingsObservations & Findings  
+SocialSocialEnvironmentEnvironmentSocialSocialEnvironmentEnvironment Activities &Activities &EngagementEngagementActivities &Activities &EngagementEngagement
+Seniors enjoy having people around
+them instead of staying alone at home.
+Many have established friend groups
+but are generally welcoming to
+newcomers.
+Some attend mainly for the social
+atmosphere rather than specific
+activities.
+The open environment encourages
+interactions, but provides limited privacy
+A wide range of activities is
+available, including games, arts &
+crafts, exercise and movies.
+Activities change daily and seniors
+can choose whether to participate.
+Some seniors are less interested and
+prefer to rest or follow what staff
+suggest.
+Seniors with mobility limitations
+may become passive observers
+rather than active participants.
+
+=== SLIDE 4 ===
+Observations & FindingsObservations & Findings  Observations & FindingsObservations & Findings  
+Convenience &Convenience &SupportSupportConvenience &Convenience &SupportSupport
+Unmet Need forUnmet Need forMeaningfulMeaningfulExperiencesExperiences
+Unmet Need forUnmet Need forMeaningfulMeaningfulExperiencesExperiences
+The centre provides meals, activities,
+transport and care all in one place.
+Scheduled transport brings seniors
+between their homes and the centre.
+Families value the convenience, despite
+the cost.
+Leaving outside the scheduled
+transport times can be difficult and
+may require seniors or their families
+to arrange their own transport.
+Seniors may still have interests andcuriosity despite physicallimitations.Limited manpower makespersonalised activities andexcursions difficult to organise.As a result, some seniors havelimited opportunities to activelyparticipate in meaningful experiences.
+
+=== SLIDE 5 ===
+Observations & FindingsObservations & Findings  Observations & FindingsObservations & Findings  
+ContextContextContextContext
+Uncle Tan (87) – Retired taxi driver at Vanguard AAC.
+Current State: Sits at Table 2 every morning; never speaks to Table 4.
+Hidden Story: Navigated Singapore before GPS and drove to Changi during its
+construction in 1978.
+The Tragedy: Reduced to "Senior #42" on the attendance sheet.
+Table Silos: Seniors stay at fixed tables with little to no interaction across groups.
+Identity: Former mechanics, welders, bus captains—seeking purpose and respect, not
+just activities.
+The Barrier: Uncle Tan (Table 2) and Uncle Lee (Table 4, ex-welder) sat just 10 feet apart
+for months without ever speaking.
+
+=== SLIDE 6 ===
+Problem Statement!Problem Statement!    Problem Statement!Problem Statement!    
+How might we transform AAC participation
+from receiving care into contributing value,
+so that retired blue-collar seniors are
+motivated to attend and stay socially
+connected?
+
+=== SLIDE 7 ===
+What Are We Building? - The Conversation Spark MVP 
+Logic Flow: 
+Taxi Driver (Uncle Tan)       ➔  AI finds shared memories ➔  Uncle Lee 🔧
+Welder at Changi Airport ➔  Conversation Prompt: “"What was Changi Airport
+like before Terminal 1?"
+TouchPoints:
+1.Staff: WhatsApp Briefing (Text summary + optional 10-sec voice briefing
+button).
+2.Family: Family Spark WhatsApp micro-updates for adult children at 5:00 PM.
+3.Volunteer: Today's Opportunity prompts for poly/university mentors.
+4.Senior: TV Screen prompts (Zero mobile app downloads required!).
+Solution — The Conversation Spark MVPSolution — The Conversation Spark MVPSolution — The Conversation Spark MVPSolution — The Conversation Spark MVP
+
+=== SLIDE 8 ===
+Solution — WorkflowSolution — WorkflowSolution — WorkflowSolution — Workflow
+1.Staff initiate 30-sec consent-based Capture Spark.
+2.Senior share his stories in the recording of the app
+3.AI remembers seniors' life stories and finds shared experiences
+between them.
+4.AI suggests one meaningful conversation staff can start today. ➔
+Triggers Conversation Spark ➔  Deeper Conversations.
+
+=== SLIDE 9 ===
+Prototype - StoryboardPrototype - StoryboardPrototype - StoryboardPrototype - Storyboard
+Uncle Tan arrives, sits quietly at Table 2. Staff initiates 30-sec Capture Spark
+Uncle Tan and Uncle Lee share tea, comparing oldChangi routes drawn on paper napkins.Spark Engine correlates story with Uncle Lee; TVdisplays Changi Airport promp
+
+=== SLIDE 10 ===
+Prototype - StoryboardPrototype - StoryboardPrototype - StoryboardPrototype - Storyboard
+Daughter receives a notification about whather dad did
+“Your dad shared an amazingstory about Changi today!
+
+=== SLIDE 11 ===
+PrototypePrototypePrototypePrototype
+Staff POV Record Senior’s Story Via Audio
+
+=== SLIDE 12 ===
+PrototypePrototypePrototypePrototype
+Children POV (Son/Daughter)
+Senior POV
+Students/Strangers/Outsiders POV
+
+=== SLIDE 13 ===
+TestingTestingTestingTesting
+What do user like about our solution? What do users criticise about our solution?
+What do users wonder about our  solution? What suggestions do users give to improve
+our solution ?
+Seniors do not need to learn a new app, as the
+solution uses familiar channels like WhatsApp
+and TV displays
+Staff appreciate that the solution helps identify
+meaningful conversation opportunities without
+increasing their workload.
+The AI may not accurately understand local
+dialects or older speech patterns.
+Some seniors may initially feel uncomfortable
+sharing personal memories.
+Some users are concerned about privacy when
+personal stories are captured and shared
+Improve support for different languages and
+dialects.
+Include photos or memorabilia to help
+trigger memories and conversations.
+Family updates
+How to handle Hokkien/Teochew dialects?
+How does the AI know which seniors have
+similar experiences?
+Can the solution continue suggesting new
+conversation topics over time?
+
+=== SLIDE 14 ===
+Problem Solution Unique Value
+Proposition Unfair Advantage Customer Segment
+Seniors struggle
+to form
+meaningful
+connections,
+often stay within
+the same social
+groups, and staff
+have limited time
+to engage every
+senior.
+An AI-powered
+conversation
+assistant that helps
+staff discover shared
+life experiences and
+spark meaningful
+conversations
+between seniors.
+By supporting seniors
+in finding common
+experiences and
+forming relationships
+outside of their typical
+table groups, we may
+transform neglected
+life stories into
+meaningful
+connections without
+having them to master
+new technology. 
+Designed around
+Singapore seniors' life
+experiences, jobs, and
+local languages to
+create more meaningful
+conversation
+suggestions.
+Retired seniors in Active Ageing Centres,
+especially those who are socially isolated or less
+active in group activities.
+Existing
+Alternatives Key Metrics Channels Early Adopters
+Group activities
+such as bingo,
+arts and crafts,
+exercise, and
+staff-led
+programmes.
+More conversations
+between seniors,
+stronger friendships,
+and less time spent
+by staff planning
+interactions.
+Conversation Spark
+uses the center's TV
+screens and existing
+communication
+platforms, such as
+WhatsApp, to contact
+elders through AACs
+and their staff.
+AACs with limited manpower and seniors who
+are less comfortable with traditional group
+activities, especially retired blue-collar seniors
+who are more inclined to bond via shared work
+experiences and personal memories. 
+Lean CanvasLean CanvasLean CanvasLean Canvas
+
+=== SLIDE 15 ===
+Lean CanvasLean CanvasLean CanvasLean Canvas
+Cost Structure Revenue Streams
+Staff training, implementation, maintenance and ongoing support. Subscription or licensing fees from AACs and community care organisations,
+supported by public-sector funding and community care grants.
+
+=== SLIDE 16 ===
+ConclusionConclusionConclusionConclusion
+D e s i r a b l e :  E n c o u r a g e s  m e a n i n g f u l  s o c i a l  c o n n e c t i o n s  t h r o u g h  p e r s o n a l i s e d
+e n g a g e m e n t ,  h e l p i n g  t h e m  r e g a i n  c o n f i d e n c e ,  d i g n i t y ,  a n d  a  s e n s e  o f  b e l o n g i n g .
+V i a b i l i t y :  O p e r a t e s  u n d e r  p u b l i c  h e a l t h  d i s t r i c t  b u d g e t s  w i t h  z e r o  c a p i t a l
+e x p e n d i t u r e ,  s u p p o r t i n g  l o n g - t e r m  s u s t a i n a b i l i t y
+F e a s i b i l i t y :  U s e s  e x i s t i n g  W h a t s A p p  i n f r a s t r u c t u r e  a n d  p r o v e n  g r a p h / L L M
+t e c h n o l o g i e s .
+
+=== SLIDE 17 ===
+ThankThankYouYouThankThankYouYou
+
+

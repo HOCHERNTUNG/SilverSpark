@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SilverSpark Communication Previews</title>
+<!-- Fonts & Icons -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed-variant": "#653e00",
+                        "tertiary-fixed": "#f8dcdc",
+                        "on-tertiary-fixed-variant": "#554243",
+                        "outline-variant": "#d8c3ad",
+                        "primary-container": "#f59e0b",
+                        "on-secondary-fixed-variant": "#294e3f",
+                        "on-surface-variant": "#534434",
+                        "on-error-container": "#93000a",
+                        "on-primary": "#ffffff",
+                        "surface-dim": "#d0dbed",
+                        "primary-fixed-dim": "#ffb95f",
+                        "on-tertiary-container": "#513f3f",
+                        "inverse-on-surface": "#eaf1ff",
+                        "surface-container": "#e6eeff",
+                        "on-secondary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "surface-tint": "#855300",
+                        "on-tertiary-fixed": "#261818",
+                        "surface-bright": "#f8f9ff",
+                        "tertiary": "#6e595a",
+                        "tertiary-container": "#c4abab",
+                        "background": "#f8f9ff",
+                        "inverse-primary": "#ffb95f",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-variant": "#d9e3f6",
+                        "secondary-container": "#c3ecd7",
+                        "primary-fixed": "#ffddb8",
+                        "surface-container-high": "#dee9fc",
+                        "on-secondary-container": "#476c5b",
+                        "outline": "#867461",
+                        "surface-container-highest": "#d9e3f6",
+                        "secondary-fixed": "#c3ecd7",
+                        "on-primary-container": "#613b00",
+                        "surface-container-low": "#eff4ff",
+                        "error": "#ba1a1a",
+                        "error-container": "#ffdad6",
+                        "on-primary-fixed": "#2a1700",
+                        "secondary": "#416656",
+                        "on-surface": "#121c2a",
+                        "tertiary-fixed-dim": "#dbc0c0",
+                        "surface": "#f8f9ff",
+                        "inverse-surface": "#27313f",
+                        "primary": "#855300",
+                        "on-secondary-fixed": "#002115",
+                        "on-background": "#121c2a",
+                        "secondary-fixed-dim": "#a8cfbc"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "sm": "12px",
+                        "gutter": "24px",
+                        "container-max": "1200px",
+                        "xs": "4px",
+                        "xl": "64px",
+                        "base": "8px",
+                        "lg": "40px",
+                        "md": "24px"
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .icon-fill {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex flex-col md:flex-row antialiased">
+<!-- Mobile Top Navigation Bar -->
+<header class="md:hidden flex justify-between items-center w-full px-gutter h-xl bg-surface shadow-sm z-50 sticky top-0">
+<div class="flex items-center gap-sm">
+<span class="font-headline-md font-bold text-primary">SilverSpark @ Bukit Merah</span>
+</div>
+<div class="flex items-center gap-sm">
+<button class="p-2 hover:bg-surface-container-low rounded-full transition-colors">
+<span class="material-symbols-outlined text-primary">notifications</span>
+</button>
+</div>
+</header>
+<!-- Desktop Side Navigation Bar -->
+<nav class="hidden md:flex flex-col h-screen w-[280px] bg-surface-container-low py-md px-sm border-r border-outline-variant sticky top-0 flex-shrink-0 z-40">
+<div class="flex items-center gap-sm px-3 mb-xl">
+<img class="w-10 h-10 rounded-full object-cover" data-alt="A minimalist logo for SilverSpark, featuring a warm golden spark motif against a clean white background. The design is modern, professional, and accessible." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmyPUvw9JkCEdc-UloDeiw-gNyale8e4yy9cTjp62TYIPl3Nh2L47_vVG5c1JqTc0SnkzGS289xM7JBCbNLVr9YW8pHIwT_aHBYxXQG_rAzQnblOFQTGfG7DU9EAvjUA75DxtZnq6Y7jByhr9yKzncU0_xLKEtyWfdrhqC-wuDQBwou_oPVjP-qwIGFmRKpv5HSMV0BLmJBpiD_JuoEpAbJVuxP1Vj1dLRPN1CaWkjmp98rt8LaltZIymOPyPI-iXF6suLVnhNyT7G"/>
+<div>
+<h1 class="font-headline-md font-bold text-primary leading-tight">SilverSpark</h1>
+<p class="font-caption text-caption text-on-surface-variant">Community Memory</p>
+</div>
+</div>
+<ul class="flex-1 space-y-2">
+<li>
+<a class="flex items-center gap-md px-4 py-3 rounded-xl text-on-surface-variant hover:text-primary hover:bg-surface-container-highest transition-all" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-label-lg">Dashboard</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-md px-4 py-3 rounded-xl text-on-surface-variant hover:text-primary hover:bg-surface-container-highest transition-all" href="#">
+<span class="material-symbols-outlined">auto_stories</span>
+<span class="font-label-lg">Community Memory</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-md px-4 py-3 rounded-xl text-on-surface-variant hover:text-primary hover:bg-surface-container-highest transition-all" href="#">
+<span class="material-symbols-outlined">add_circle</span>
+<span class="font-label-lg">Capture</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-md px-4 py-3 rounded-xl text-primary font-bold bg-surface-container-highest transition-all scale-95 origin-left" href="#">
+<span class="material-symbols-outlined icon-fill">analytics</span>
+<span class="font-label-lg">Insights</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-md px-4 py-3 rounded-xl text-on-surface-variant hover:text-primary hover:bg-surface-container-highest transition-all" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-label-lg">Settings</span>
+</a>
+</li>
+</ul>
+<div class="mt-auto pt-6">
+<button class="w-full bg-primary-container text-on-primary-container font-label-lg py-3 rounded-xl hover:opacity-90 transition-opacity flex justify-center items-center gap-2 h-[56px] shadow-sm">
+<span class="material-symbols-outlined">add</span>
+                Capture Story
+            </button>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-1 flex flex-col w-full max-w-container-max mx-auto px-gutter py-xl">
+<div class="mb-lg">
+<h2 class="font-display-lg text-[48px] font-bold text-on-surface tracking-tight mb-2">Communication Previews</h2>
+<p class="font-body-lg text-[20px] text-on-surface-variant max-w-2xl">Automated WhatsApp outreach mockups for different community segments.</p>
+</div>
+<!-- Three Column Grid for Mobile Mocks -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-xl place-items-center lg:place-items-start">
+<!-- Mockup 1: Staff -->
+<div class="flex flex-col items-center w-full max-w-[320px]">
+<h3 class="font-headline-md font-semibold text-primary mb-md text-center">Staff Briefing</h3>
+<!-- Phone Frame -->
+<div class="w-full aspect-[9/19] bg-[#EFEAE2] rounded-[2.5rem] border-[8px] border-surface-variant shadow-lg overflow-hidden flex flex-col relative">
+<!-- WhatsApp Header -->
+<div class="bg-[#075E54] text-white px-3 py-3 flex items-center gap-3 shrink-0">
+<span class="material-symbols-outlined text-[20px]">arrow_back</span>
+<div class="w-8 h-8 rounded-full bg-white/20 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]">campaign</span>
+</div>
+<div class="flex-1 min-w-0">
+<h4 class="font-label-lg font-semibold truncate leading-tight">SilverSpark Hub</h4>
+<p class="text-[12px] opacity-80 leading-none mt-1">Bot</p>
+</div>
+</div>
+<!-- Chat Area -->
+<div class="flex-1 p-3 overflow-y-auto flex flex-col gap-sm">
+<div class="text-center w-full my-2">
+<span class="bg-[#D1E6DD] text-[#556960] text-[12px] px-3 py-1 rounded-full shadow-sm">Today</span>
+</div>
+<!-- Received Message -->
+<div class="bg-surface-container-lowest text-on-surface self-start max-w-[85%] rounded-tr-xl rounded-br-xl rounded-bl-xl p-3 shadow-sm relative">
+<p class="font-body-md text-[15px] leading-snug">
+                                🌅 <strong>Good morning, Staff!</strong><br/><br/>
+                                Here is the morning briefing and today's Sparks list:<br/><br/>
+                                • <span class="text-primary font-medium">Mr. Lim</span> celebrates his 80th birthday today.🎂<br/>
+                                • <span class="text-primary font-medium">Mdm Tan</span> shared a new recipe memory.<br/>
+                                • Remind <span class="text-primary font-medium">Uncle Wong</span> about the photography session at 2 PM.<br/><br/>
+                                Have a great day ahead!
+                            </p>
+<div class="text-right mt-1">
+<span class="text-[11px] text-on-surface-variant opacity-70">08:00</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Mockup 2: Family -->
+<div class="flex flex-col items-center w-full max-w-[320px]">
+<h3 class="font-headline-md font-semibold text-primary mb-md text-center">Family Update</h3>
+<!-- Phone Frame -->
+<div class="w-full aspect-[9/19] bg-[#EFEAE2] rounded-[2.5rem] border-[8px] border-surface-variant shadow-lg overflow-hidden flex flex-col relative">
+<!-- WhatsApp Header -->
+<div class="bg-[#075E54] text-white px-3 py-3 flex items-center gap-3 shrink-0">
+<span class="material-symbols-outlined text-[20px]">arrow_back</span>
+<div class="w-8 h-8 rounded-full bg-white/20 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]">family_restroom</span>
+</div>
+<div class="flex-1 min-w-0">
+<h4 class="font-label-lg font-semibold truncate leading-tight">SilverSpark Family</h4>
+<p class="text-[12px] opacity-80 leading-none mt-1">Bot</p>
+</div>
+</div>
+<!-- Chat Area -->
+<div class="flex-1 p-3 overflow-y-auto flex flex-col gap-sm">
+<div class="text-center w-full my-2">
+<span class="bg-[#D1E6DD] text-[#556960] text-[12px] px-3 py-1 rounded-full shadow-sm">Today</span>
+</div>
+<!-- Received Message -->
+<div class="bg-surface-container-lowest text-on-surface self-start max-w-[85%] rounded-tr-xl rounded-br-xl rounded-bl-xl p-3 shadow-sm relative">
+<div class="bg-surface-variant rounded-lg p-2 mb-2 flex gap-2">
+<div class="w-10 h-10 bg-primary/20 rounded flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary text-[20px]">auto_stories</span>
+</div>
+<div>
+<p class="text-[13px] font-semibold text-primary line-clamp-1">New Memory Added</p>
+<p class="text-[12px] text-on-surface-variant line-clamp-1">Bukit Merah Archive</p>
+</div>
+</div>
+<p class="font-body-md text-[15px] leading-snug">
+                                Hello! Just wanted to share that today Mdm Lee shared a lovely story about her wedding day back in 1972. 💍✨<br/><br/>
+<a class="text-[#027EB5] hover:underline" href="#">See the memory here.</a>
+</p>
+<div class="text-right mt-1">
+<span class="text-[11px] text-on-surface-variant opacity-70">10:30</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Mockup 3: Volunteer -->
+<div class="flex flex-col items-center w-full max-w-[320px]">
+<h3 class="font-headline-md font-semibold text-primary mb-md text-center">Volunteer Alert</h3>
+<!-- Phone Frame -->
+<div class="w-full aspect-[9/19] bg-[#EFEAE2] rounded-[2.5rem] border-[8px] border-surface-variant shadow-lg overflow-hidden flex flex-col relative">
+<!-- WhatsApp Header -->
+<div class="bg-[#075E54] text-white px-3 py-3 flex items-center gap-3 shrink-0">
+<span class="material-symbols-outlined text-[20px]">arrow_back</span>
+<div class="w-8 h-8 rounded-full bg-white/20 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]">volunteer_activism</span>
+</div>
+<div class="flex-1 min-w-0">
+<h4 class="font-label-lg font-semibold truncate leading-tight">SilverSpark Vol.</h4>
+<p class="text-[12px] opacity-80 leading-none mt-1">Bot</p>
+</div>
+</div>
+<!-- Chat Area -->
+<div class="flex-1 p-3 overflow-y-auto flex flex-col gap-sm">
+<div class="text-center w-full my-2">
+<span class="bg-[#D1E6DD] text-[#556960] text-[12px] px-3 py-1 rounded-full shadow-sm">Today</span>
+</div>
+<!-- Received Message -->
+<div class="bg-surface-container-lowest text-on-surface self-start max-w-[85%] rounded-tr-xl rounded-br-xl rounded-bl-xl p-3 shadow-sm relative border-l-4 border-primary">
+<p class="font-body-md text-[15px] leading-snug">
+                                📣 <strong>New Opportunity!</strong><br/><br/>
+                                We need a hand! Help record Uncle Tan's vintage photography collection this Friday.<br/><br/>
+                                Location: Blk 112 Activity Room<br/>
+                                Time: 2:00 PM - 4:00 PM<br/><br/>
+                                Reply "YES" if you can make it! 📸
+                            </p>
+<div class="text-right mt-1">
+<span class="text-[11px] text-on-surface-variant opacity-70">14:15</span>
+</div>
+</div>
+<!-- Sent Message (Simulated response) -->
+<div class="bg-[#DCF8C6] text-on-surface self-end max-w-[85%] rounded-tl-xl rounded-bl-xl rounded-br-xl p-3 shadow-sm relative mt-2">
+<p class="font-body-md text-[15px] leading-snug">
+                                YES
+                            </p>
+<div class="text-right mt-1 flex justify-end items-center gap-1">
+<span class="text-[11px] text-on-surface-variant opacity-70">14:18</span>
+<span class="material-symbols-outlined text-[14px] text-[#34B7F1]">done_all</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Mobile Bottom Nav Bar (Simulated standard app nav, suppressed here as requested by layout focus, but keeping structure intact if needed, omitting for this specific visual requested by prompt to save space) -->
+</body></html>

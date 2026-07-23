@@ -1,0 +1,325 @@
+/* SilverSpark Product Experience Exhibit — Adhering Strictly to DESIGN.md */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  --bg-dark: #070A0F;
+  --bg-cream: #F8F9FF;
+  --text-dark: #121C2A;
+  --text-light: #F8FAFC;
+  --text-muted: #94A3B8;
+  
+  --gold-warm: #F59E0B;
+  --gold-deep: #855300;
+  --gold-glow: rgba(245, 158, 11, 0.35);
+  
+  --sage-green: #416656;
+  --terracotta: #6E595A;
+  --border-subtle: rgba(255, 255, 255, 0.12);
+
+  --font-heading: 'Outfit', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden; /* ZERO SCROLLBARS */
+  font-family: var(--font-body);
+  background-color: var(--bg-dark);
+  color: var(--text-light);
+  user-select: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Minimalist Quiet Header */
+.quiet-exhibit-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  padding: 28px 56px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  pointer-events: none;
+}
+
+.brand-exhibit-title {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-family: var(--font-heading);
+  font-size: 22px;
+  font-weight: 700;
+  color: #FFFFFF;
+  letter-spacing: -0.02em;
+}
+
+.breath-node-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--gold-warm);
+  box-shadow: 0 0 16px var(--gold-warm);
+  animation: breathe 3s infinite ease-in-out;
+}
+
+.replay-learning-btn {
+  pointer-events: auto;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #FFFFFF;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 13px;
+  padding: 10px 24px;
+  border-radius: 30px;
+  cursor: pointer;
+  backdrop-filter: blur(20px);
+  transition: all 0.3s ease;
+}
+
+.replay-learning-btn:hover {
+  background: var(--gold-warm);
+  color: #070A0F;
+  border-color: var(--gold-warm);
+  box-shadow: 0 0 25px var(--gold-glow);
+}
+
+/* Full Viewport Continuous Scene Container */
+.scene-experience-stage {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#living-roots-canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+/* Bespoke Scene Compositions (No Templates) */
+.scene-composition {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0 60px;
+  opacity: 0;
+  transform: scale(0.98);
+  pointer-events: none;
+  transition: opacity 1.2s ease, transform 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.scene-composition.active {
+  opacity: 1;
+  transform: scale(1);
+  pointer-events: auto;
+}
+
+/* Oversized Editorial Typography (DESIGN.md) */
+.editorial-statement-huge {
+  font-family: var(--font-heading);
+  font-size: 68px;
+  font-weight: 700;
+  line-height: 1.12;
+  color: #FFFFFF;
+  text-align: center;
+  letter-spacing: -0.03em;
+  max-width: 960px;
+}
+
+.editorial-subtext {
+  font-size: 22px;
+  font-weight: 400;
+  color: var(--gold-warm);
+  margin-top: 24px;
+  text-align: center;
+  letter-spacing: -0.01em;
+}
+
+/* Scene Two: Interactive Senior Discovery Nodes */
+.senior-discovery-cluster {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 48px;
+  flex-wrap: wrap;
+}
+
+.senior-organic-node {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border-subtle);
+  border-radius: 50%;
+  width: 130px;
+  height: 130px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  backdrop-filter: blur(16px);
+}
+
+.senior-organic-node:hover {
+  border-color: var(--gold-warm);
+  background: rgba(245, 158, 11, 0.1);
+  transform: scale(1.08);
+  box-shadow: 0 0 35px var(--gold-glow);
+}
+
+.node-initials {
+  font-family: var(--font-heading);
+  font-size: 26px;
+  font-weight: 800;
+  color: #FFFFFF;
+}
+
+.node-name-caption {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+.floating-story-tag {
+  position: absolute;
+  bottom: -36px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #FFFFFF;
+  color: #070A0F;
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+  opacity: 0;
+  transition: all 0.35s ease;
+  pointer-events: none;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.senior-organic-node:hover .floating-story-tag {
+  opacity: 1;
+  bottom: -46px;
+}
+
+/* Scene Four: Speech-to-Memory Drift Element */
+.speech-transform-canvas-box {
+  width: 100%;
+  max-width: 860px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border-subtle);
+  border-radius: 32px;
+  padding: 48px;
+  text-align: center;
+  backdrop-filter: blur(24px);
+}
+
+.speech-transcript-text {
+  font-family: var(--font-heading);
+  font-size: 28px;
+  font-weight: 500;
+  color: #FFFFFF;
+  line-height: 1.4;
+  margin-bottom: 32px;
+}
+
+.drifting-memory-words {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.memory-word-pill {
+  background: rgba(245, 158, 11, 0.15);
+  border: 1px solid var(--gold-warm);
+  color: var(--gold-warm);
+  padding: 8px 22px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 700;
+  animation: float-gentle 4s infinite ease-in-out;
+}
+
+/* Scene Nine: Interface Morph Overlay */
+.software-morph-overlay {
+  background: var(--bg-cream);
+  color: var(--text-dark);
+  border-radius: 32px;
+  padding: 44px;
+  max-width: 1100px;
+  width: 100%;
+  border: 1px solid var(--border-subtle);
+  box-shadow: 0 30px 80px rgba(0,0,0,0.5);
+}
+
+/* Quiet Stepper Navigation Controls */
+.quiet-stepper-nav {
+  position: fixed;
+  bottom: 32px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: rgba(15, 23, 42, 0.7);
+  backdrop-filter: blur(20px);
+  padding: 8px 24px;
+  border-radius: 40px;
+  border: 1px solid var(--border-subtle);
+}
+
+.btn-scene-step {
+  background: rgba(255, 255, 255, 0.1);
+  color: #FFFFFF;
+  border: none;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-weight: 700;
+  transition: all 0.25s ease;
+}
+
+.btn-scene-step:hover {
+  background: var(--gold-warm);
+  color: #070A0F;
+}
+
+@keyframes breathe {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.35); opacity: 0.6; }
+}
+
+@keyframes float-gentle {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}

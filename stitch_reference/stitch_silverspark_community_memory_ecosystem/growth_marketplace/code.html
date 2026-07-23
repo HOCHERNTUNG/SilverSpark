@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Community Growth Analytics &amp; Marketplace</title>
+<!-- Google Fonts & Material Symbols -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed-variant": "#653e00",
+                        "tertiary-fixed": "#f8dcdc",
+                        "on-tertiary-fixed-variant": "#554243",
+                        "outline-variant": "#d8c3ad",
+                        "primary-container": "#f59e0b",
+                        "on-secondary-fixed-variant": "#294e3f",
+                        "on-surface-variant": "#534434",
+                        "on-error-container": "#93000a",
+                        "on-primary": "#ffffff",
+                        "surface-dim": "#d0dbed",
+                        "primary-fixed-dim": "#ffb95f",
+                        "on-tertiary-container": "#513f3f",
+                        "inverse-on-surface": "#eaf1ff",
+                        "surface-container": "#e6eeff",
+                        "on-secondary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "surface-tint": "#855300",
+                        "on-tertiary-fixed": "#261818",
+                        "surface-bright": "#f8f9ff",
+                        "tertiary": "#6e595a",
+                        "tertiary-container": "#c4abab",
+                        "background": "#f8f9ff",
+                        "inverse-primary": "#ffb95f",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-variant": "#d9e3f6",
+                        "secondary-container": "#c3ecd7",
+                        "primary-fixed": "#ffddb8",
+                        "surface-container-high": "#dee9fc",
+                        "on-secondary-container": "#476c5b",
+                        "outline": "#867461",
+                        "surface-container-highest": "#d9e3f6",
+                        "secondary-fixed": "#c3ecd7",
+                        "on-primary-container": "#613b00",
+                        "surface-container-low": "#eff4ff",
+                        "error": "#ba1a1a",
+                        "error-container": "#ffdad6",
+                        "on-primary-fixed": "#2a1700",
+                        "secondary": "#416656",
+                        "on-surface": "#121c2a",
+                        "tertiary-fixed-dim": "#dbc0c0",
+                        "surface": "#f8f9ff",
+                        "inverse-surface": "#27313f",
+                        "primary": "#855300",
+                        "on-secondary-fixed": "#002115",
+                        "on-background": "#121c2a",
+                        "secondary-fixed-dim": "#a8cfbc"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "sm": "12px",
+                        "gutter": "24px",
+                        "container-max": "1200px",
+                        "xs": "4px",
+                        "xl": "64px",
+                        "base": "8px",
+                        "lg": "40px",
+                        "md": "24px"
+                    },
+                    "fontFamily": {
+                        "caption": ["Inter"],
+                        "label-lg": ["Inter"],
+                        "display-lg-mobile": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "caption": ["14px", { "lineHeight": "20px", "fontWeight": "500" }],
+                        "label-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+                        "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-lg": ["20px", { "lineHeight": "30px", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-md": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        /* Tactile Shadow utility */
+        .shadow-tactile {
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md text-body-md antialiased min-h-screen relative overflow-x-hidden">
+<!-- Background Shader Animation -->
+
+<!-- Mobile TopNavBar -->
+<nav class="md:hidden bg-surface shadow-sm fixed w-full top-0 z-50 flex justify-between items-center px-gutter h-xl">
+<div class="font-headline-md text-headline-md font-bold text-primary">SilverSpark @ Bukit Merah</div>
+<div class="flex items-center gap-sm">
+<button class="w-10 h-10 rounded-full flex items-center justify-center text-primary hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">notifications</span>
+</button>
+<button class="bg-primary-container text-on-primary-container px-sm py-xs rounded-full font-label-lg text-label-lg shadow-sm hover:scale-95 duration-100 transition-transform">
+                Capture Story
+            </button>
+</div>
+</nav>
+<div class="flex h-screen pt-xl md:pt-0">
+<!-- Desktop SideNavBar -->
+<aside class="hidden md:flex flex-col bg-surface-container-low h-full w-[280px] py-md px-sm border-r border-outline-variant fixed left-0 top-0 z-40">
+<div class="mb-lg px-sm">
+<h1 class="font-headline-md text-headline-md font-bold text-primary">SilverSpark</h1>
+<p class="font-caption text-caption text-on-surface-variant">Community Memory</p>
+</div>
+<nav class="flex-1 flex flex-col gap-xs">
+<!-- Dashboard -->
+<a class="flex items-center gap-sm px-sm py-sm rounded-lg text-on-surface-variant hover:text-primary hover:bg-surface-container-highest transition-all group" href="#">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform">dashboard</span>
+<span class="font-label-lg text-label-lg">Dashboard</span>
+</a>
+<!-- Community Memory -->
+<a class="flex items-center gap-sm px-sm py-sm rounded-lg text-on-surface-variant hover:text-primary hover:bg-surface-container-highest transition-all group" href="#">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform">auto_stories</span>
+<span class="font-label-lg text-label-lg">Community Memory</span>
+</a>
+<!-- Capture -->
+<a class="flex items-center gap-sm px-sm py-sm rounded-lg text-on-surface-variant hover:text-primary hover:bg-surface-container-highest transition-all group" href="#">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform">add_circle</span>
+<span class="font-label-lg text-label-lg">Capture</span>
+</a>
+<!-- Insights (ACTIVE) -->
+<a class="flex items-center gap-sm px-sm py-sm rounded-lg text-primary font-bold bg-surface-container-highest shadow-sm scale-98 transition-transform" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">analytics</span>
+<span class="font-label-lg text-label-lg">Insights</span>
+</a>
+<!-- Settings -->
+<a class="flex items-center gap-sm px-sm py-sm rounded-lg text-on-surface-variant hover:text-primary hover:bg-surface-container-highest transition-all group" href="#">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform">settings</span>
+<span class="font-label-lg text-label-lg">Settings</span>
+</a>
+</nav>
+<div class="mt-auto pt-md">
+<button class="w-full bg-primary-container text-on-primary-container h-14 rounded-xl font-label-lg text-label-lg shadow-tactile hover:brightness-105 transition-all flex items-center justify-center gap-sm">
+<span class="material-symbols-outlined">add</span>
+                    Capture Story
+                </button>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="flex-1 md:ml-[280px] p-gutter md:p-lg overflow-y-auto">
+<div class="max-w-container-max mx-auto">
+<header class="mb-lg">
+<h2 class="font-display-lg-mobile md:font-display-lg text-on-surface">Community Growth</h2>
+<p class="font-body-lg text-on-surface-variant mt-xs">Tracking our collective memory and strengthening bonds.</p>
+</header>
+<!-- Top Section: Analytics Bento Grid -->
+<section class="grid grid-cols-1 lg:grid-cols-3 gap-gutter mb-xl">
+<!-- Main Chart Area -->
+<div class="lg:col-span-2 bg-surface-container-lowest/80 backdrop-blur-md rounded-[24px] p-gutter border border-outline-variant/30 shadow-tactile relative overflow-hidden group hover:border-primary/30 transition-colors">
+<div class="flex justify-between items-start mb-md">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Growth Overview</h3>
+<p class="font-caption text-caption text-on-surface-variant">Relationships &amp; Stories over the past 12 months</p>
+</div>
+<button class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">more_horiz</span>
+</button>
+</div>
+<!-- Abstract Chart Visualization -->
+<div class="h-64 w-full relative rounded-xl overflow-hidden bg-surface-container-low/50 flex items-end px-sm pb-sm gap-xs" data-alt="A stylized, modern data visualization background showing a subtle, glowing area chart in warm gold and sage green. The lines are smooth and organic, resting on a clean cream surface with a soft tactile aesthetic, representing community growth over time." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA7_6lNuUqC1xAePXCQbxQ17NKnC7PK3wKSUQPS3dO4YrUrQxZybHkO5RLOQRnhZYfp5uPX1jKH7umc3pKH-rNEDUblOuPLI_ILL1s7XY4W7mAeh36nGiKwstPy4VWeaz8zB-gHsalsBPPHWUG9OuocxmkvvGK3xIOjp_OdbCZJcyu8a_lVbj72BAGEdHcQmOTI8cPyORoFjEVrhh6pkMxUMnoys7c0pYjEYLIRZAl3PG0rl7KRze2grMbocBZEy9C8oFJLcJVeefCi')">
+<!-- Simulated bar/line data points -->
+<div class="w-full h-[40%] bg-secondary-container rounded-t-md opacity-60 hover:opacity-100 transition-opacity"></div>
+<div class="w-full h-[55%] bg-secondary-container rounded-t-md opacity-60 hover:opacity-100 transition-opacity"></div>
+<div class="w-full h-[70%] bg-primary-container rounded-t-md opacity-80 hover:opacity-100 transition-opacity shadow-lg"></div>
+<div class="w-full h-[85%] bg-primary-container rounded-t-md opacity-90 hover:opacity-100 transition-opacity shadow-lg"></div>
+<div class="w-full h-[60%] bg-secondary-container rounded-t-md opacity-60 hover:opacity-100 transition-opacity"></div>
+</div>
+</div>
+<!-- Stats Column -->
+<div class="flex flex-col gap-gutter">
+<!-- Stat 1 -->
+<div class="flex-1 bg-surface-container-lowest/80 backdrop-blur-md rounded-[24px] p-gutter border border-outline-variant/30 shadow-tactile flex flex-col justify-center relative overflow-hidden">
+<div class="absolute -right-4 -top-4 w-24 h-24 bg-primary/10 rounded-full blur-xl"></div>
+<div class="flex items-center gap-sm mb-sm text-primary">
+<span class="material-symbols-outlined p-xs bg-primary-container/20 rounded-full">group_add</span>
+<span class="font-label-lg text-label-lg">Relationships Discovered</span>
+</div>
+<div class="font-display-lg text-on-surface">1,248</div>
+<div class="font-caption text-caption text-secondary mt-xs flex items-center gap-xs">
+<span class="material-symbols-outlined text-sm">trending_up</span> +12% this month
+                            </div>
+</div>
+<!-- Stat 2 -->
+<div class="flex-1 bg-surface-container-lowest/80 backdrop-blur-md rounded-[24px] p-gutter border border-outline-variant/30 shadow-tactile flex flex-col justify-center relative overflow-hidden">
+<div class="absolute -right-4 -bottom-4 w-24 h-24 bg-secondary/10 rounded-full blur-xl"></div>
+<div class="flex items-center gap-sm mb-sm text-secondary">
+<span class="material-symbols-outlined p-xs bg-secondary-container/50 rounded-full">auto_stories</span>
+<span class="font-label-lg text-label-lg">Stories Captured</span>
+</div>
+<div class="font-display-lg text-on-surface">856</div>
+<div class="font-caption text-caption text-secondary mt-xs flex items-center gap-xs">
+<span class="material-symbols-outlined text-sm">trending_up</span> +8% this month
+                            </div>
+</div>
+</div>
+</section>
+<!-- Bottom Section: Marketplace -->
+<section>
+<header class="flex justify-between items-end mb-md">
+<div>
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-on-surface">Spark Marketplace</h2>
+<p class="font-body-md text-on-surface-variant">Explore upcoming modules to deepen community engagement.</p>
+</div>
+<button class="hidden md:flex text-primary font-label-lg text-label-lg items-center gap-xs hover:underline">
+                            View Roadmap <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</header>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Card 1: Conversation -->
+<div class="bg-surface-container-lowest rounded-[24px] border border-outline-variant/30 shadow-tactile overflow-hidden group cursor-pointer hover:-translate-y-1 transition-transform duration-300">
+<div class="h-40 w-full relative">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A modern, high-quality digital illustration of two elderly individuals engaged in a warm, joyful conversation over tea. The setting is a bright, sunlit community cafe in Singapore, featuring soft pastel colors, warm gold accents, and a tactile, scrapbook-like aesthetic. The mood is uplifting, dignified, and socially connected." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0-ng-RH4JQEJKolosrmIh96AqHja8R8_ztcXdQ_Kz7IYJ0MeTuZF0gDuSnkHbFV3u6keCKPlWSkukUHf-ntHe8w8pyXyXq-K2yTSRUU216VYDDNo6bbWkio2m4jJzk01WE45jjZ36qa5tQoBkp7oi8WIZNB_o_bjj81uOoXKp7bGoUUFCQijaCJbeNWJ0SZH0fghLGQq-PYRiID7_DzTeIMiUpO7iLI62WaJL0mgupsSQUfTPKUo3KMqaHjcXBiKMAicRo7pai7sG"/>
+<div class="absolute top-sm right-sm bg-surface/90 backdrop-blur px-sm py-xs rounded-full font-caption text-caption text-primary flex items-center gap-xs shadow-sm">
+<span class="material-symbols-outlined text-[16px]">upcoming</span> Q3
+                                </div>
+</div>
+<div class="p-md">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-xs">Conversation</h3>
+<p class="font-caption text-caption text-on-surface-variant line-clamp-2">Tools to facilitate guided, meaningful dialogues between generations.</p>
+</div>
+</div>
+<!-- Card 2: Heritage -->
+<div class="bg-surface-container-lowest rounded-[24px] border border-outline-variant/30 shadow-tactile overflow-hidden group cursor-pointer hover:-translate-y-1 transition-transform duration-300">
+<div class="h-40 w-full relative">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A stylized, modern archival display featuring vintage photographs and cultural artifacts neatly arranged on a clean, soft cream surface. The aesthetic combines traditional heritage with modern corporate UI design, using subtle drop shadows, warm ambient lighting, and sage green accents to create a sense of dignified history and community memory." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPSsy69Sr_oh1Zmfmo_B2gIPJNn0WYn-gqdawzk7z-4GbevoYFWzsnZcVwd5IKYrn32vmsFC4F5PpBeezu5xaFKcsKUlhnn0RDJlnrIYQLwUcBxULZy8Ehwsj4wr0dc0Y5QYwtVVSO0OEV5B2y8fUA4kT-UV-iLkJ5bpEqVj_GbRtKjA1e7AFjDFkBgPn9pUhtRCT-Cmj6suDuq5Fp-ZJSoA_40ct2Fp6aVjnF6Sqr3q7rQXgSmDDt-uBp0bhsX6RWhDYt8gjqvn8N"/>
+</div>
+<div class="p-md">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-xs">Heritage</h3>
+<p class="font-caption text-caption text-on-surface-variant line-clamp-2">Digitize and tag physical artifacts with rich historical context.</p>
+</div>
+</div>
+<!-- Card 3: Family -->
+<div class="bg-surface-container-lowest rounded-[24px] border border-outline-variant/30 shadow-tactile overflow-hidden group cursor-pointer hover:-translate-y-1 transition-transform duration-300">
+<div class="h-40 w-full relative">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A beautiful, contemporary graphic design representing family connections, showing a stylized, abstract family tree with interlocking geometric shapes in warm terracotta, sage green, and soft gold. The background is a clean, pillowy white surface with a tactile, paper-like texture. The overall feeling is safe, generational, and lovingly crafted." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAh7Wmtse2zFTXqmfP_CNMqr20MxaYsH7nzJ7HMqEbceQMw85kiiKrfBf78wrK8X2vTo1v3sasie9WHlKJq4Nw4xnsNln4E26QnyqgAIovjBObRqEs_Xi4KTi7RwW1KSj4NHgZKrZthr0zkoA_triMUi5-i1xpf6L1GTOl2Gn1qgnO5xZ7y45mtsZR3fUFbvtcdX9j61W-CW-yM7Fz9_eLQ1xQ1RmWF3vhQUvtJqVm4WivZf6DWDTRrF_vkCPy5voJSdXpR5jshColw"/>
+</div>
+<div class="p-md">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-xs">Family</h3>
+<p class="font-caption text-caption text-on-surface-variant line-clamp-2">Private networks for families to share intimate milestones securely.</p>
+</div>
+</div>
+<!-- Card 4: Volunteer -->
+<div class="bg-surface-container-lowest rounded-[24px] border border-outline-variant/30 shadow-tactile overflow-hidden group cursor-pointer hover:-translate-y-1 transition-transform duration-300">
+<div class="h-40 w-full relative">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="An energetic yet gentle illustration of community volunteers organizing an event, set in a modern, light-filled public space in Singapore. The color palette features vibrant but soft primary colors like warm yellow and calm teal. The visual style is human-centric, focusing on collaboration, active participation, and positive civic engagement." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC377X5b268bTp6e41qpLOBgjrgFSEuwHvKq6jonJHYhXKe0t2INC_DMHtCdCsoo81VQSI-Nfz8RfGO1DbNAQKrXVfOZkzKzwjvsvYWEgD9ZaCQo0G-C8zCnPNqE-4WOrlyiBwUq7UAYDVSqkEQxCtK2g8eynges425FYDlRSGzZP9IkACBr2QFdkmdm0FZa_X0QJOpye6jV2OBjBh0eP7d-6Pdn6GuRZ0oxmP2Pd52Iumd_RtkyANcAZ45zXKFLsWRYCNFi32Z_H8n"/>
+<div class="absolute top-sm right-sm bg-surface/90 backdrop-blur px-sm py-xs rounded-full font-caption text-caption text-primary flex items-center gap-xs shadow-sm">
+<span class="material-symbols-outlined text-[16px]">upcoming</span> Q4
+                                </div>
+</div>
+<div class="p-md">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-xs">Volunteer</h3>
+<p class="font-caption text-caption text-on-surface-variant line-clamp-2">Match skills and availability with local community needs seamlessly.</p>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+</div>
+</body></html>

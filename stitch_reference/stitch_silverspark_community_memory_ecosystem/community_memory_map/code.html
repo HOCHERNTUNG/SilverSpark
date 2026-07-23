@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Community Memory Map - SilverSpark</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed-variant": "#653e00",
+                        "tertiary-fixed": "#f8dcdc",
+                        "on-tertiary-fixed-variant": "#554243",
+                        "outline-variant": "#d8c3ad",
+                        "primary-container": "#f59e0b",
+                        "on-secondary-fixed-variant": "#294e3f",
+                        "on-surface-variant": "#534434",
+                        "on-error-container": "#93000a",
+                        "on-primary": "#ffffff",
+                        "surface-dim": "#d0dbed",
+                        "primary-fixed-dim": "#ffb95f",
+                        "on-tertiary-container": "#513f3f",
+                        "inverse-on-surface": "#eaf1ff",
+                        "surface-container": "#e6eeff",
+                        "on-secondary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "surface-tint": "#855300",
+                        "on-tertiary-fixed": "#261818",
+                        "surface-bright": "#f8f9ff",
+                        "tertiary": "#6e595a",
+                        "tertiary-container": "#c4abab",
+                        "background": "#f8f9ff",
+                        "inverse-primary": "#ffb95f",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-variant": "#d9e3f6",
+                        "secondary-container": "#c3ecd7",
+                        "primary-fixed": "#ffddb8",
+                        "surface-container-high": "#dee9fc",
+                        "on-secondary-container": "#476c5b",
+                        "outline": "#867461",
+                        "surface-container-highest": "#d9e3f6",
+                        "secondary-fixed": "#c3ecd7",
+                        "on-primary-container": "#613b00",
+                        "surface-container-low": "#eff4ff",
+                        "error": "#ba1a1a",
+                        "error-container": "#ffdad6",
+                        "on-primary-fixed": "#2a1700",
+                        "secondary": "#416656",
+                        "on-surface": "#121c2a",
+                        "tertiary-fixed-dim": "#dbc0c0",
+                        "surface": "#f8f9ff",
+                        "inverse-surface": "#27313f",
+                        "primary": "#855300",
+                        "on-secondary-fixed": "#002115",
+                        "on-background": "#121c2a",
+                        "secondary-fixed-dim": "#a8cfbc"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "sm": "12px",
+                        "gutter": "24px",
+                        "container-max": "1200px",
+                        "xs": "4px",
+                        "xl": "64px",
+                        "base": "8px",
+                        "lg": "40px",
+                        "md": "24px"
+                    },
+                    fontFamily: {
+                        "caption": ["Inter"],
+                        "label-lg": ["Inter"],
+                        "display-lg-mobile": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-lg": ["Inter"]
+                    },
+                    fontSize: {
+                        "caption": ["14px", { "lineHeight": "20px", "fontWeight": "500" }],
+                        "label-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+                        "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-lg": ["20px", { "lineHeight": "30px", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-md": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }]
+                    },
+                    boxShadow: {
+                        'tactile': '0 15px 30px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -5px rgba(0, 0, 0, 0.01)',
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        /* Floating animations for map nodes */
+        @keyframes float-slow {
+            0%, 100% { transform: translateY(0) translateX(0); }
+            50% { transform: translateY(-10px) translateX(5px); }
+        }
+        @keyframes float-medium {
+            0%, 100% { transform: translateY(0) translateX(0); }
+            50% { transform: translateY(-15px) translateX(-8px); }
+        }
+        @keyframes float-fast {
+            0%, 100% { transform: translateY(0) translateX(0); }
+            50% { transform: translateY(-8px) translateX(10px); }
+        }
+
+        .animate-float-1 { animation: float-slow 6s ease-in-out infinite; }
+        .animate-float-2 { animation: float-medium 7s ease-in-out infinite; }
+        .animate-float-3 { animation: float-fast 5s ease-in-out infinite; }
+
+        /* SVG Line drawing animation on load */
+        @keyframes drawLine {
+            to { stroke-dashoffset: 0; }
+        }
+        .connection-line {
+            stroke-dasharray: 1000;
+            stroke-dashoffset: 1000;
+            animation: drawLine 2s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background h-screen overflow-hidden flex flex-col md:flex-row font-body-md">
+<!-- TopNavBar (Mobile Only) -->
+<nav class="md:hidden bg-surface shadow-sm sticky top-0 z-50 flex justify-between items-center w-full px-gutter h-xl">
+<div class="flex items-center gap-sm">
+<div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-on-primary-container">auto_awesome</span>
+</div>
+<span class="font-headline-md text-headline-md font-bold text-primary">SilverSpark @ Bukit Merah</span>
+</div>
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined text-primary text-[28px] cursor-pointer">notifications</span>
+<img alt="User Profile" class="w-10 h-10 rounded-full object-cover border-2 border-surface-container" data-alt="A close-up portrait of a cheerful elderly Singaporean woman with silver hair, wearing a vibrant floral blouse. The lighting is soft and natural, emphasizing a warm, inviting, and dignified mood consistent with a modern community platform." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCG0NrOsQh4bfHfujG-nMECbQpk9_45y05iM7ZOJIvrWizfaHPeKJduS_qmn2362bwW8ftLXaUsyI6bn3OueszC39ngiznOBnuzeW7Cl_gStw4NRJaOrNUJc7WWLOYcDohKr5Yl0j-ynKDReX1Gm3Mx1R33NPFglwDwIjQDnlY3ioM2jLsvpPg-21zlb59PD0wzxasc3xgEj-wVWLbkIESbVaUWIK9mxfhCtUiVSKoKTi_AfQxYHP_hwgcZgZ0fPxDoVDroyGRC-W_3"/>
+</div>
+</nav>
+<!-- SideNavBar (Desktop Only) -->
+<nav class="hidden md:flex flex-col h-full w-[280px] bg-surface-container-low py-md px-sm border-r border-outline-variant shrink-0 z-40 relative">
+<div class="px-sm mb-xl flex items-center gap-sm">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-on-primary-container text-[28px]" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+</div>
+<div>
+<h1 class="font-headline-md text-headline-md font-bold text-primary tracking-tight">SilverSpark</h1>
+<p class="font-caption text-caption text-on-surface-variant">Community Memory</p>
+</div>
+</div>
+<div class="flex flex-col gap-sm flex-1">
+<!-- Dashboard (Inactive) -->
+<a class="flex items-center gap-md px-md py-sm rounded-xl text-on-surface-variant hover:text-primary hover:bg-surface-container-highest transition-all group" href="#">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform">dashboard</span>
+<span class="font-label-lg text-label-lg">Dashboard</span>
+</a>
+<!-- Community Memory (Active) -->
+<a class="flex items-center gap-md px-md py-sm rounded-xl bg-surface-variant text-primary font-bold shadow-sm relative overflow-hidden transform scale-95 transition-transform duration-100" href="#">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-primary rounded-r-full"></div>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">auto_stories</span>
+<span class="font-label-lg text-label-lg">Community Memory</span>
+</a>
+<!-- Capture (Inactive) -->
+<a class="flex items-center gap-md px-md py-sm rounded-xl text-on-surface-variant hover:text-primary hover:bg-surface-container-highest transition-all group" href="#">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform">add_circle</span>
+<span class="font-label-lg text-label-lg">Capture</span>
+</a>
+<!-- Insights (Inactive) -->
+<a class="flex items-center gap-md px-md py-sm rounded-xl text-on-surface-variant hover:text-primary hover:bg-surface-container-highest transition-all group" href="#">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform">analytics</span>
+<span class="font-label-lg text-label-lg">Insights</span>
+</a>
+<!-- Settings (Inactive) -->
+<a class="flex items-center gap-md px-md py-sm rounded-xl text-on-surface-variant hover:text-primary hover:bg-surface-container-highest transition-all group mt-auto" href="#">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform">settings</span>
+<span class="font-label-lg text-label-lg">Settings</span>
+</a>
+</div>
+<div class="mt-lg px-sm">
+<button class="w-full bg-primary-container text-on-primary-container font-label-lg text-label-lg py-sm px-md rounded-xl shadow-sm hover:brightness-95 transition-all flex justify-center items-center gap-sm">
+<span class="material-symbols-outlined">edit_square</span>
+                Capture Story
+            </button>
+</div>
+</nav>
+<!-- Main Content Area -->
+<main class="flex-1 flex flex-col relative overflow-hidden bg-background">
+<!-- Interactive Graph Canvas -->
+<div class="absolute inset-0 z-0 overflow-hidden bg-surface-bright" id="map-canvas">
+<!-- SVG Layer for Connection Lines -->
+<svg class="absolute inset-0 w-full h-full pointer-events-none" xmlns="http://www.w3.org/2000/svg">
+<!-- Shared Language (Primary/Gold) -->
+<line class="connection-line opacity-60" stroke="#f59e0b" stroke-linecap="round" stroke-width="3" x1="25%" x2="50%" y1="35%" y2="50%"></line>
+<line class="connection-line opacity-60" stroke="#f59e0b" stroke-linecap="round" stroke-width="3" x1="50%" x2="75%" y1="50%" y2="40%"></line>
+<!-- Work Experience (Secondary/Sage) -->
+<line class="connection-line opacity-60" stroke="#416656" stroke-linecap="round" stroke-width="3" x1="50%" x2="45%" y1="50%" y2="75%"></line>
+<line class="connection-line opacity-60" stroke="#416656" stroke-linecap="round" stroke-width="3" x1="45%" x2="70%" y1="75%" y2="80%"></line>
+<!-- Common History (Tertiary/Warm) -->
+<line class="connection-line opacity-60" stroke="#6e595a" stroke-linecap="round" stroke-width="3" x1="25%" x2="15%" y1="35%" y2="60%"></line>
+<line class="connection-line opacity-60" stroke="#6e595a" stroke-linecap="round" stroke-width="3" x1="15%" x2="45%" y1="60%" y2="75%"></line>
+</svg>
+<!-- Nodes (Avatars) -->
+<!-- Node 1: Center -->
+<div class="absolute top-[50%] left-[50%] -translate-x-1/2 -translate-y-1/2 z-10 animate-float-1 flex flex-col items-center group cursor-pointer">
+<div class="relative">
+<div class="w-20 h-20 rounded-full border-4 border-primary-container p-1 bg-surface shadow-tactile transition-transform group-hover:scale-110 duration-300">
+<img class="w-full h-full rounded-full object-cover" data-alt="A portrait of a dignified elderly Asian man with glasses, smiling warmly. He is wearing a crisp collared shirt. The background is a soft, blurred studio setting with warm lighting, conveying wisdom and approachability suitable for a community elder." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAz0QmhxWVKK6htjDG_gcWFEFYI--Nh3cpDpQrjpXBRiAo3_quh0YwPv5XJFPkmOvfZ73p1_u8Nd5C6wGbXnLWwx2toFor7s0rwTqEW_eZUPadCTQRe8gPQ7mGwVoTHO9yoEk9piIQjAodcx4D5GKHU5hcx5JQegh9_zlkJXyIdtprZj2RuLXPxJrsVJkrBes6BlBNA0D0Rr5pdADXlKaO7RN8gCAEmbeCFoHa3Uzxikl3srdzeZVVot2hSyeHrg0Gm_RC7S69-Cgmu"/>
+</div>
+<div class="absolute -bottom-2 left-1/2 -translate-x-1/2 bg-surface px-3 py-1 rounded-full shadow-sm border border-outline-variant whitespace-nowrap">
+<span class="font-label-lg text-[14px] text-on-surface font-bold">Mr. Tan</span>
+</div>
+</div>
+</div>
+<!-- Node 2: Top Left -->
+<div class="absolute top-[35%] left-[25%] -translate-x-1/2 -translate-y-1/2 z-10 animate-float-2 flex flex-col items-center group cursor-pointer">
+<div class="relative">
+<div class="w-16 h-16 rounded-full border-4 border-tertiary p-1 bg-surface shadow-tactile transition-transform group-hover:scale-110 duration-300">
+<img class="w-full h-full rounded-full object-cover" data-alt="A portrait of an elderly Singaporean woman with a gentle expression, wearing traditional attire with modern subtle patterns. Soft, natural lighting highlights her textured, silver hair against a clean, light cream background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGUKqsDfuyMkypw1_DaD6LEKicKR-UWfLxdGZfbeXS_gyDxfAB5oqngSZsaxxseCnJrYPbB3s_sYwQzLUXoGCNXRM1ZaciY9GhRrk4GT5eE9d2AIZpCrPS09ee0AYtC_TPbxius_0d5ACV6rbZaMuYGPftz9zB5p4BPYg9g_bzdik5NH1FT9HPFAtOOxTsRDwKJSt_usofH5aLlIB3paHCKgV1YxyZLxCW_jPxKd1r5TREXcCF4p2a84r9H306XUU87ym0188Zc9Fh"/>
+</div>
+<div class="absolute -bottom-2 left-1/2 -translate-x-1/2 bg-surface px-3 py-1 rounded-full shadow-sm border border-outline-variant whitespace-nowrap">
+<span class="font-label-lg text-[14px] text-on-surface font-bold">Madam Lee</span>
+</div>
+</div>
+</div>
+<!-- Node 3: Top Right -->
+<div class="absolute top-[40%] left-[75%] -translate-x-1/2 -translate-y-1/2 z-10 animate-float-3 flex flex-col items-center group cursor-pointer">
+<div class="relative">
+<div class="w-16 h-16 rounded-full border-4 border-primary-container p-1 bg-surface shadow-tactile transition-transform group-hover:scale-110 duration-300">
+<img class="w-full h-full rounded-full object-cover" data-alt="An energetic elderly man with a wide smile, wearing a casual polo shirt. He appears active and engaged. The photo has a bright, high-key aesthetic with a soft pastel background, matching a modern, uplifting community design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuChL7hJtYbtAsVx6IBkUbLt36_CbKk-kVVeYM_MhLEpvzyDw37MQl3aTnchjDPLGq2H8Idnab_vxT5F6Hxd_LqvGx5kiuSSlbTfFfLHSuXIx8HAxOzpfU5L5EuC28vYuocbne7j3RmInpiJV_mOb1PpphDoLxNleHgCxlPQONhY0FDwDcwrHfIL3j1TeS06SB4hccv1y8LWuIgwjo5H1im8SGw-5W9XeubpnvcXRMesaSEISZCBiGPDTw9Q-XQTYr5olI87UB_jCit4"/>
+</div>
+<div class="absolute -bottom-2 left-1/2 -translate-x-1/2 bg-surface px-3 py-1 rounded-full shadow-sm border border-outline-variant whitespace-nowrap">
+<span class="font-label-lg text-[14px] text-on-surface font-bold">Uncle Lim</span>
+</div>
+</div>
+</div>
+<!-- Node 4: Bottom Center -->
+<div class="absolute top-[75%] left-[45%] -translate-x-1/2 -translate-y-1/2 z-10 animate-float-1 flex flex-col items-center group cursor-pointer" style="animation-delay: -2s;">
+<div class="relative">
+<div class="w-16 h-16 rounded-full border-4 border-secondary p-1 bg-surface shadow-tactile transition-transform group-hover:scale-110 duration-300">
+<img class="w-full h-full rounded-full object-cover" data-alt="A close-up of an elderly woman with short, practical gray hair, wearing a simple, elegant blouse. She has a thoughtful, serene expression. The lighting is soft and diffused, creating a calm and respectful mood against a light background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuALAVe5CxYeH25btTpMAnRCXkTzdTADKIkSM_g1mjWtsm9UrVz4twU9uippvLTnvWJ96gl7vQYAUyPk4p9Q94h7uD6CGjmxGK5kjk8VTflPoeZneNAtciCVNPYrRRvf2yT5wax4V3Pz3fy9z6BbTwzluSSt5MR05m3iPs-cjLKBcr--QaJN32Ngyr43M1pJTU0lr1TdjjncTtEuVPu7W2n7ZKTn7UBxk_8lmROJvsCjd2sVnwF80cZdJulYMDVtvcUkXDLt2600T3zR"/>
+</div>
+<div class="absolute -bottom-2 left-1/2 -translate-x-1/2 bg-surface px-3 py-1 rounded-full shadow-sm border border-outline-variant whitespace-nowrap">
+<span class="font-label-lg text-[14px] text-on-surface font-bold">Auntie Wong</span>
+</div>
+</div>
+</div>
+<!-- Node 5: Far Bottom Right -->
+<div class="absolute top-[80%] left-[70%] -translate-x-1/2 -translate-y-1/2 z-10 animate-float-2 flex flex-col items-center group cursor-pointer" style="animation-delay: -1s;">
+<div class="relative">
+<div class="w-14 h-14 rounded-full border-4 border-secondary p-1 bg-surface shadow-tactile transition-transform group-hover:scale-110 duration-300">
+<img class="w-full h-full rounded-full object-cover" data-alt="A portrait of an older gentleman looking slightly off-camera with a nostalgic smile. He wears a comfortable sweater. The image features a shallow depth of field, blurring out a warm, cream-toned background to emphasize a tactile, high-quality visual style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5VdCH2hFbct4js5GCZTv8g-3Y3H-94Kg_RnLo8ZvIwgt0cPECztt2upGmS7H9DlDV-CgJ0yijjyXq3QmFr46h-XtY0YPhVv0x2Zvw1YNaMe8Odl7IcwdybR3yr31sq4CEcI2LFvsXl_AjNDngpIJAvYrhIIoQ9jnkxxOSyAWXOpmOcwn819BhGrZe6X4-z3t-SGmLDSu0h3IgOq-8PUst2fKiLAxWAMbxN1_MHLqzAKteajh1ZCYkxsjyI7vsacopwstDeqZCg85m"/>
+</div>
+<div class="absolute -bottom-2 left-1/2 -translate-x-1/2 bg-surface px-3 py-1 rounded-full shadow-sm border border-outline-variant whitespace-nowrap">
+<span class="font-label-lg text-[14px] text-on-surface font-bold">Mr. Nair</span>
+</div>
+</div>
+</div>
+<!-- Node 6: Far Left -->
+<div class="absolute top-[60%] left-[15%] -translate-x-1/2 -translate-y-1/2 z-10 animate-float-3 flex flex-col items-center group cursor-pointer" style="animation-delay: -3s;">
+<div class="relative">
+<div class="w-14 h-14 rounded-full border-4 border-tertiary p-1 bg-surface shadow-tactile transition-transform group-hover:scale-110 duration-300">
+<img class="w-full h-full rounded-full object-cover" data-alt="A kind-looking elderly woman holding a cup of tea, looking directly at the viewer. She wears a floral dress. The lighting is bright and even, highlighting her features softly against a clean, uncluttered white backdrop." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0AzJcdFQe1QFdWQgDWj9TYZlBSTlXKrEBmmQYj_kQeWt7h3xLLxPe5_8S5WcUOJyghhZsqP1Z0sljJRPB6N9lkCmfSNM_R5UjVwK4TNk603swGem0TpSU1xXZ_t9PGZciOP40xk6784oDB6tD6CeH5ouBPWrXR1eRunEuf2OFxTP4cttBfxPY0gbb4ZgG5Xg9CEBuav5py1TLcg74fcEMNZCwPnzxQV1NmRV5O-5pWoN4BHLEq4L4RPwPhGDxTAJozcaDKOslPlSd"/>
+</div>
+<div class="absolute -bottom-2 left-1/2 -translate-x-1/2 bg-surface px-3 py-1 rounded-full shadow-sm border border-outline-variant whitespace-nowrap">
+<span class="font-label-lg text-[14px] text-on-surface font-bold">Mrs. Teo</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Filter Sidebar (Overlay on right) -->
+<aside class="absolute top-md right-md bottom-md w-80 bg-surface/95 backdrop-blur-md rounded-2xl shadow-tactile border border-outline-variant flex flex-col z-20 overflow-hidden transform transition-transform">
+<div class="p-md border-b border-surface-variant flex justify-between items-center bg-surface">
+<h2 class="font-headline-md text-headline-md font-bold text-on-surface">Explore Map</h2>
+<button class="w-10 h-10 rounded-full hover:bg-surface-variant flex items-center justify-center text-on-surface-variant transition-colors">
+<span class="material-symbols-outlined">filter_list</span>
+</button>
+</div>
+<div class="p-md flex-1 overflow-y-auto space-y-xl">
+<!-- Filter Group: Connection Type -->
+<div class="space-y-sm">
+<h3 class="font-label-lg text-label-lg text-on-surface-variant uppercase tracking-wider text-xs">Connections</h3>
+<div class="space-y-sm mt-sm">
+<!-- Shared Language -->
+<label class="flex items-center justify-between p-sm rounded-xl hover:bg-surface-container-lowest cursor-pointer border border-transparent hover:border-outline-variant transition-all group">
+<div class="flex items-center gap-sm">
+<div class="w-4 h-4 rounded-full bg-primary-container"></div>
+<span class="font-body-md text-body-md text-on-surface font-medium">Shared Language</span>
+</div>
+<div class="w-10 h-6 bg-primary rounded-full relative transition-colors shadow-inner">
+<div class="absolute right-1 top-1 w-4 h-4 bg-surface rounded-full shadow-sm"></div>
+</div>
+</label>
+<!-- Common History -->
+<label class="flex items-center justify-between p-sm rounded-xl hover:bg-surface-container-lowest cursor-pointer border border-transparent hover:border-outline-variant transition-all group">
+<div class="flex items-center gap-sm">
+<div class="w-4 h-4 rounded-full bg-tertiary"></div>
+<span class="font-body-md text-body-md text-on-surface font-medium">Common History</span>
+</div>
+<div class="w-10 h-6 bg-primary rounded-full relative transition-colors shadow-inner">
+<div class="absolute right-1 top-1 w-4 h-4 bg-surface rounded-full shadow-sm"></div>
+</div>
+</label>
+<!-- Work Experience -->
+<label class="flex items-center justify-between p-sm rounded-xl hover:bg-surface-container-lowest cursor-pointer border border-transparent hover:border-outline-variant transition-all group">
+<div class="flex items-center gap-sm">
+<div class="w-4 h-4 rounded-full bg-secondary"></div>
+<span class="font-body-md text-body-md text-on-surface font-medium">Work Experience</span>
+</div>
+<div class="w-10 h-6 bg-surface-variant rounded-full relative transition-colors shadow-inner">
+<div class="absolute left-1 top-1 w-4 h-4 bg-surface rounded-full shadow-sm"></div>
+</div>
+</label>
+</div>
+</div>
+<!-- Info Card -->
+<div class="bg-surface-container-low p-md rounded-xl border border-surface-variant">
+<div class="flex items-start gap-sm mb-xs">
+<span class="material-symbols-outlined text-primary mt-1">info</span>
+<div>
+<h4 class="font-label-lg text-label-lg text-primary font-bold">Discover Stories</h4>
+<p class="font-caption text-caption text-on-surface-variant mt-1">Click on a connection line or a neighbor's portrait to view shared memories and archival photos.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="p-md bg-surface border-t border-surface-variant">
+<button class="w-full h-12 bg-surface text-primary border border-primary font-label-lg text-label-lg rounded-xl hover:bg-surface-container-lowest transition-colors">
+                    Reset Map
+                </button>
+</div>
+</aside>
+</main>
+</body></html>

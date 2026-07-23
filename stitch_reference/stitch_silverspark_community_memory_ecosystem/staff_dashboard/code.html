@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AAC Staff Dashboard - Morning Command Centre</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed-variant": "#653e00",
+                        "tertiary-fixed": "#f8dcdc",
+                        "on-tertiary-fixed-variant": "#554243",
+                        "outline-variant": "#d8c3ad",
+                        "primary-container": "#f59e0b",
+                        "on-secondary-fixed-variant": "#294e3f",
+                        "on-surface-variant": "#534434",
+                        "on-error-container": "#93000a",
+                        "on-primary": "#ffffff",
+                        "surface-dim": "#d0dbed",
+                        "primary-fixed-dim": "#ffb95f",
+                        "on-tertiary-container": "#513f3f",
+                        "inverse-on-surface": "#eaf1ff",
+                        "surface-container": "#e6eeff",
+                        "on-secondary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "surface-tint": "#855300",
+                        "on-tertiary-fixed": "#261818",
+                        "surface-bright": "#f8f9ff",
+                        "tertiary": "#6e595a",
+                        "tertiary-container": "#c4abab",
+                        "background": "#f8f9ff",
+                        "inverse-primary": "#ffb95f",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-variant": "#d9e3f6",
+                        "secondary-container": "#c3ecd7",
+                        "primary-fixed": "#ffddb8",
+                        "surface-container-high": "#dee9fc",
+                        "on-secondary-container": "#476c5b",
+                        "outline": "#867461",
+                        "surface-container-highest": "#d9e3f6",
+                        "secondary-fixed": "#c3ecd7",
+                        "on-primary-container": "#613b00",
+                        "surface-container-low": "#eff4ff",
+                        "error": "#ba1a1a",
+                        "error-container": "#ffdad6",
+                        "on-primary-fixed": "#2a1700",
+                        "secondary": "#416656",
+                        "on-surface": "#121c2a",
+                        "tertiary-fixed-dim": "#dbc0c0",
+                        "surface": "#f8f9ff",
+                        "inverse-surface": "#27313f",
+                        "primary": "#855300",
+                        "on-secondary-fixed": "#002115",
+                        "on-background": "#121c2a",
+                        "secondary-fixed-dim": "#a8cfbc"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "sm": "12px",
+                        "gutter": "24px",
+                        "container-max": "1200px",
+                        "xs": "4px",
+                        "xl": "64px",
+                        "base": "8px",
+                        "lg": "40px",
+                        "md": "24px"
+                    },
+                    "fontFamily": {
+                        "caption": ["Inter"],
+                        "label-lg": ["Inter"],
+                        "display-lg-mobile": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "caption": ["14px", { "lineHeight": "20px", "fontWeight": "500" }],
+                        "label-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+                        "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-lg": ["20px", { "lineHeight": "30px", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-md": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .tactile-shadow {
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05), 0 1px 3px rgba(0, 0, 0, 0.02);
+        }
+        .ambient-shadow {
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen font-body-md text-body-md overflow-x-hidden selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar Web (hidden on md) -->
+<nav class="hidden md:flex justify-between items-center w-full px-gutter h-xl max-w-container-max mx-auto bg-surface dark:bg-inverse-surface shadow-sm sticky top-0 z-50 transition-all duration-300">
+<div class="flex items-center gap-md">
+<h1 class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed-dim">SilverSpark @ Bukit Merah</h1>
+</div>
+<div class="flex items-center gap-sm">
+<button class="w-10 h-10 rounded-full flex items-center justify-center hover:bg-surface-container-low dark:hover:bg-surface-container-highest transition-colors text-on-surface-variant dark:text-outline-variant">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">notifications</span>
+</button>
+<button class="bg-primary-container text-on-primary-container hover:bg-primary-fixed transition-colors px-6 py-2 rounded-xl font-label-lg text-label-lg flex items-center gap-2 h-14 min-w-[120px] justify-center tactile-shadow">
+<span class="material-symbols-outlined">add</span>
+                Capture Story
+            </button>
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-surface-container-highest cursor-pointer hover:border-primary transition-colors">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="A small, circular avatar portrait of a smiling older gentleman with white hair, wearing a neat button-down shirt. The lighting is soft and flattering, suitable for a professional yet warm profile picture. The background is a subtle, solid color that complements the warm, natural tones of his face." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSJuLGhBkcxjLjapFcOxzZ-Alw-DFTiCG85G4UYDXKLXBEXb1tIgyMmRIjgSlJg6JbX0PELT3-a8ef3-fvQVsZ6dp_eODvbcw-Dg3zZ9s_BInBYTirRwxzfEGwb_F9X3k3tFEUaswfPHb59wvgG15n6iVjv4G4x2KNWgRfVvjdEOMSBrb18DiHaM31nCE-8Ytl7vNR682WNYYIrlA6qLwbh1QUca4G5xo9JVJX2owWNp6UsTCGq6Lu0WQrmeF4_3XpCVtAbLz7-Urg"/>
+</div>
+</div>
+</nav>
+<!-- TopAppBar Mobile (visible only on mobile) -->
+<header class="md:hidden flex justify-between items-center w-full px-gutter h-xl bg-surface dark:bg-inverse-surface shadow-sm sticky top-0 z-50">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile font-bold text-primary dark:text-primary-fixed-dim">SilverSpark</h1>
+<div class="w-8 h-8 rounded-full overflow-hidden">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="A small, circular avatar portrait of a smiling older gentleman with white hair, wearing a neat button-down shirt. The lighting is soft and flattering, suitable for a professional yet warm profile picture. The background is a subtle, solid color that complements the warm, natural tones of his face." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWYCIEK1Njo8Bx_rSaIEnAY71GIzRJKuKMz7n6ygb3RUTW8c0YLXePxKmNQVh2Oapf0mk8FJvj5_-c4vD8dLgkSeqiZnO4ebZeHxnsn9W3FvHKmtcSXc0SPijJnzDf0kr2RTvN0ybhpgz6Yoip3h-oQPC4hRye_UDHoMUFfLDbYNPy1_w3unmQDoiNpd11JOjzhlEvznp-tRaC-rL75M1If7XmK-Ziyh8fUSC4OX2vamCvfMAJnFdiTXRiQucUW5hRXNsg7wg7mVPO"/>
+</div>
+</header>
+<div class="flex max-w-container-max mx-auto">
+<!-- SideNavBar -->
+<aside class="hidden md:flex flex-col h-[calc(100vh-64px)] py-md px-sm border-r border-outline-variant dark:border-outline bg-surface-container-low dark:bg-surface-container-highest w-xl sticky top-xl z-40 transition-all duration-300 hover:w-[240px] group overflow-hidden">
+<div class="flex flex-col gap-sm flex-1">
+<a class="flex items-center gap-md px-4 py-3 rounded-xl bg-surface-container-highest text-primary font-bold tactile-shadow transition-all group-hover:px-4" href="#">
+<span class="material-symbols-outlined shrink-0" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+<span class="font-label-lg text-label-lg whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity duration-300">Dashboard</span>
+</a>
+<a class="flex items-center gap-md px-4 py-3 rounded-xl text-on-surface-variant hover:text-primary hover:bg-surface-container transition-all group-hover:px-4" href="#">
+<span class="material-symbols-outlined shrink-0" style="font-variation-settings: 'FILL' 0;">auto_stories</span>
+<span class="font-label-lg text-label-lg whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity duration-300">Community Memory</span>
+</a>
+<a class="flex items-center gap-md px-4 py-3 rounded-xl text-on-surface-variant hover:text-primary hover:bg-surface-container transition-all group-hover:px-4" href="#">
+<span class="material-symbols-outlined shrink-0" style="font-variation-settings: 'FILL' 0;">add_circle</span>
+<span class="font-label-lg text-label-lg whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity duration-300">Capture</span>
+</a>
+<a class="flex items-center gap-md px-4 py-3 rounded-xl text-on-surface-variant hover:text-primary hover:bg-surface-container transition-all group-hover:px-4" href="#">
+<span class="material-symbols-outlined shrink-0" style="font-variation-settings: 'FILL' 0;">analytics</span>
+<span class="font-label-lg text-label-lg whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity duration-300">Insights</span>
+</a>
+<a class="flex items-center gap-md px-4 py-3 rounded-xl text-on-surface-variant hover:text-primary hover:bg-surface-container transition-all group-hover:px-4 mt-auto" href="#">
+<span class="material-symbols-outlined shrink-0" style="font-variation-settings: 'FILL' 0;">settings</span>
+<span class="font-label-lg text-label-lg whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity duration-300">Settings</span>
+</a>
+</div>
+</aside>
+<!-- Main Content -->
+<main class="flex-1 px-5 md:px-lg py-md md:py-lg pb-32 md:pb-lg w-full">
+<!-- Header Section -->
+<div class="mb-lg flex flex-col md:flex-row justify-between items-start md:items-end gap-sm">
+<div>
+<h2 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-background mb-2">Morning Command Centre</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Welcome back. Here's what's happening at Bukit Merah today.</p>
+</div>
+<div class="flex items-center gap-xs bg-surface-container rounded-xl px-4 py-2 border border-outline-variant">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">cloud</span>
+<span class="font-label-lg text-label-lg text-on-surface">24°C, Cloudy</span>
+</div>
+</div>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Today's Sparks (Wide Card) -->
+<section class="md:col-span-12 lg:col-span-8 bg-surface rounded-[24px] p-6 tactile-shadow border border-surface-container-high relative overflow-hidden">
+<!-- Subtle Background Gradient for "Spark" feel -->
+<div class="absolute inset-0 bg-gradient-to-br from-secondary-container/30 to-primary-container/10 pointer-events-none"></div>
+<div class="relative z-10 flex justify-between items-center mb-6">
+<div class="flex items-center gap-2">
+<div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">tips_and_updates</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Today's Sparks</h3>
+</div>
+<button class="text-primary hover:text-primary-fixed-dim font-label-lg text-label-lg flex items-center gap-1 transition-colors">
+                            View All <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-sm relative z-10">
+<!-- Spark Card 1 -->
+<div class="bg-surface-container-lowest rounded-xl p-4 border border-outline-variant hover:border-primary-fixed hover:bg-surface-container-low transition-all cursor-pointer group">
+<div class="flex -space-x-2 mb-3">
+<img alt="Uncle Tan" class="w-8 h-8 rounded-full border-2 border-surface object-cover" data-alt="A small circular avatar of an elderly Asian man smiling gently. The image is bright and clear, conveying a sense of warmth and wisdom. The style is natural and inviting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7u_ckV5Pwom201HhAvcwe2mmrL5UQ5i7kpGq3hmUO_xBKHZTq6GYimVxYynnjR8akuuzObz849ZL9IXorIsWMnKEL5vgT_6nYK1JSDxlWya2tgCHkLrzgBrQousiuGAybi2jfR2nQi8BwNVGLed1bmkHss3dHOdqqlfndbxAHnOtyAywaAC_YtagRynDBFiDJTUGRC-E6UpjWzvU31IJJpAfbjHnPOi4FI1V6VHzfNWnCd9cElzka80N7gL6c6OTxORmHWX5ZzcUx"/>
+<img alt="Mdm Lee" class="w-8 h-8 rounded-full border-2 border-surface object-cover" data-alt="A small circular avatar of an elderly Asian woman with a kind expression. The lighting is soft and flattering, highlighting her gentle features. The background is slightly blurred." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCatgwpft6bW0psv0yd7EQECHIg9nucYqcw3y6iGk8e66J6opAiX1UjwutZHCIcdbmCB_fEfLd7qLJU0QgI2xXMJMqcrGhRjkamFCRt7VHB-giyjg-vJ6lXfXmlMVvo9tiCv8vZhcvlWjftxcC1hbhAAxkp4LS3s0f5__cqJh954mB5iOSzk5z9Duh8v2buzZeH4AvMArtT1j0C6IdiRsfWzKX59KhP25yRItZacd_wKkzbBQELCwF9WBPoNIEvP1_eNEZwz11skEWi"/>
+</div>
+<p class="font-body-md text-body-md text-on-surface mb-2 line-clamp-3">Uncle Tan &amp; Mdm Lee: Both worked in Keppel Harbour in the 70s.</p>
+<span class="inline-flex items-center gap-1 font-caption text-caption text-secondary">
+<span class="material-symbols-outlined text-[16px]">forum</span> Suggest introduction
+                            </span>
+</div>
+<!-- Spark Card 2 -->
+<div class="bg-surface-container-lowest rounded-xl p-4 border border-outline-variant hover:border-primary-fixed hover:bg-surface-container-low transition-all cursor-pointer group">
+<div class="flex -space-x-2 mb-3">
+<img alt="Mr Ahmad" class="w-8 h-8 rounded-full border-2 border-surface object-cover" data-alt="A small circular avatar of an elderly man with glasses, looking thoughtful. The image has a calm, slightly muted color palette, suitable for a professional yet personal profile picture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRrsaMww8aKJV11mI0p9DYP6sdM6vpLLl43id_rGUNnu-cg0QJk7mH-aADdoYlNf3gU_EviedS4RydydC0sPLOPtR24_eyqdJJS2PGdnfbuZMGK4kC5QAdB7aQ3y-zTA-_wYUJg7foN36b-A9k3dj3gIGjRXVfJPFqvSPJY1z8E04DTB1W1iyIl0r4qLIaEW1FmTiPDfSju8ss9Lr4DubF4vlOn206F-6WzeEshxNB9FP9xH1NoJFUeevR8wTLJ04QxUbOJGoJYi6J"/>
+<div class="w-8 h-8 rounded-full border-2 border-surface bg-tertiary-container flex items-center justify-center text-on-tertiary-container font-caption text-caption">
+                                    +2
+                                </div>
+</div>
+<p class="font-body-md text-body-md text-on-surface mb-2 line-clamp-3">3 members mentioned attending the first National Day Parade.</p>
+<span class="inline-flex items-center gap-1 font-caption text-caption text-secondary">
+<span class="material-symbols-outlined text-[16px]">event_note</span> Start group chat
+                            </span>
+</div>
+<!-- Spark Card 3 -->
+<div class="bg-surface-container-lowest rounded-xl p-4 border border-outline-variant hover:border-primary-fixed hover:bg-surface-container-low transition-all cursor-pointer group">
+<div class="flex -space-x-2 mb-3">
+<img alt="Aunty Rose" class="w-8 h-8 rounded-full border-2 border-surface object-cover" data-alt="A small circular avatar of an elderly woman wearing a vibrant floral blouse. She is smiling broadly. The image feels energetic and full of life, with bright, natural lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmaC7OOZW3-9QJzfiFFNGQFLLKhrC-jwiEx5ul6g2swaDSZ4ZacRthrPUlS6tubBoioOnZlBCzmkaA01lX3_lSL7k_pSFByUXn9t119cz3f0Wvh-qOefQB40WN_XbiksDSKDqt5NniNQL7sXc6X-V-s0soz5yhYs34XRibYBxs9_qQ3Y6Iut_LKly3_cZcgdWNP3-hVox6VHPbXKKpG_IMXXnR5PaZcZlE2MDLmfQ5S49r_CK8wVwiDpsJ69OruGS-Y_Nbz8DIxy5K"/>
+</div>
+<p class="font-body-md text-body-md text-on-surface mb-2 line-clamp-3">Aunty Rose brought old photos of Tiong Bahru market today.</p>
+<span class="inline-flex items-center gap-1 font-caption text-caption text-primary">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">photo_camera</span> Capture memory now
+                            </span>
+</div>
+</div>
+</section>
+<!-- Quick Stats Column -->
+<div class="md:col-span-12 lg:col-span-4 flex flex-col gap-gutter">
+<!-- Attendance -->
+<section class="bg-surface rounded-[24px] p-6 tactile-shadow border border-surface-container-high flex-1 flex flex-col justify-center">
+<div class="flex items-center gap-2 mb-4">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">groups</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Morning Session</h3>
+</div>
+<div class="flex items-baseline gap-2 mb-2">
+<span class="text-display-lg font-display-lg text-on-background">42</span>
+<span class="font-body-lg text-body-lg text-on-surface-variant">/ 50 Arrived</span>
+</div>
+<div class="w-full bg-surface-container-highest rounded-full h-2 mb-4 overflow-hidden">
+<div class="bg-secondary h-2 rounded-full" style="width: 84%"></div>
+</div>
+<p class="font-caption text-caption text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary">info</span>
+                            8 regular members absent today.
+                        </p>
+</section>
+<!-- Insights Card -->
+<section class="bg-tertiary-container rounded-[24px] p-6 tactile-shadow text-on-tertiary-container flex-1 flex flex-col justify-center relative overflow-hidden">
+<div class="absolute top-0 right-0 p-4 opacity-20 pointer-events-none">
+<span class="material-symbols-outlined text-[64px]" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>
+</div>
+<h4 class="font-label-lg text-label-lg font-bold mb-2 z-10">Did you know?</h4>
+<p class="font-body-md text-body-md z-10 leading-relaxed">
+                            12 seniors here have shared memories of the 1961 Bukit Ho Swee fire. 
+                        </p>
+<a class="inline-flex items-center gap-1 font-label-lg text-label-lg mt-4 z-10 hover:underline" href="#">
+                            View Collection <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</section>
+</div>
+</div>
+<!-- Bottom Section -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter mt-gutter">
+<!-- Recent Stories Feed -->
+<section class="md:col-span-12 lg:col-span-8 bg-surface rounded-[24px] p-6 tactile-shadow border border-surface-container-high">
+<div class="flex justify-between items-center mb-6">
+<h3 class="font-headline-md text-headline-md text-on-surface">Recent Stories</h3>
+</div>
+<div class="flex flex-col gap-0 divide-y divide-outline-variant">
+<!-- Story Item 1 -->
+<div class="py-4 flex gap-4 group cursor-pointer hover:bg-surface-container-lowest transition-colors -mx-4 px-4 rounded-xl">
+<div class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-secondary-container" style="font-variation-settings: 'FILL' 1;">restaurant</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-1">
+<h4 class="font-label-lg text-label-lg text-on-surface group-hover:text-primary transition-colors">The Best Char Kway Teow</h4>
+<span class="font-caption text-caption text-on-surface-variant">2h ago</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-2 line-clamp-2">Mr Lim recounts the bustling atmosphere of the old street food stalls near Redhill before they were relocated.</p>
+<div class="flex items-center gap-2">
+<img alt="Mr Lim" class="w-6 h-6 rounded-full object-cover" data-alt="A tiny circular profile picture of an elderly man." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAs47BS_e6lC83yQbghnPsxjnC0ST_1RyVR6Wf0L92vm1fiP7Jok4IxpNkQGAzlJ7LQPKDH7cWW9kWUX1BkPKc0bildaUV6cJslpvwsBwMPI-RxmNh3HmvW2fh3D-909A8ZrN8ylAPhuGJBZB9IAPPO6y2beWkgU66ll6F6bfsas7MMUywZEPZBymhGE1mzQPwdcarpqjl8qtI3VFfonHAUs1TvwwoB9B6YAeQHtdsiiigaocJkSYvsGSiSCJuskghHz2srDb88f-z3"/>
+<span class="font-caption text-caption text-on-surface-variant">By Sarah (Staff)</span>
+</div>
+</div>
+</div>
+<!-- Story Item 2 -->
+<div class="py-4 flex gap-4 group cursor-pointer hover:bg-surface-container-lowest transition-colors -mx-4 px-4 rounded-xl">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-primary-container" style="font-variation-settings: 'FILL' 1;">train</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-1">
+<h4 class="font-label-lg text-label-lg text-on-surface group-hover:text-primary transition-colors">First Train Ride</h4>
+<span class="font-caption text-caption text-on-surface-variant">Yesterday</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-2 line-clamp-2">Mdm Tan remembers taking the train from Tanjong Pagar railway station to Malaysia to visit relatives in 1965.</p>
+<div class="flex items-center gap-2">
+<img alt="Mdm Tan" class="w-6 h-6 rounded-full object-cover" data-alt="A tiny circular profile picture of an elderly woman." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7OTdJ_3ZRhTuElJFQETN8h_4BDSaUfAupuI46YsGadazqO3MAi6N16DHV8qtfEOLwp-syDYMbZfJnl5wonR_topAhnATCA0lVqWCTNYyNZu64y235p4vQMXM2dhNW6O50W-oi7dvqiSm-cFuxjtz31X6S1dqxvA1mh-_gQqvgnx3WnvkGjbYzD4zjGI3hZ2A_j3f3ByzNHxvS7MWUsps0_ylif5k5B-y2l1pSr68qd414Npl3huGC9-ZrHXBngY_NVBJMC_Hv5fHi"/>
+<span class="font-caption text-caption text-on-surface-variant">By David (Staff)</span>
+</div>
+</div>
+</div>
+<!-- Story Item 3 -->
+<div class="py-4 flex gap-4 group cursor-pointer hover:bg-surface-container-lowest transition-colors -mx-4 px-4 rounded-xl">
+<div class="w-12 h-12 rounded-full bg-tertiary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-tertiary-container" style="font-variation-settings: 'FILL' 1;">school</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-1">
+<h4 class="font-label-lg text-label-lg text-on-surface group-hover:text-primary transition-colors">School Days in attap houses</h4>
+<span class="font-caption text-caption text-on-surface-variant">Yesterday</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-2 line-clamp-2">A group discussion about walking barefoot to school in the kampong days.</p>
+<div class="flex -space-x-2 items-center">
+<img alt="User" class="w-6 h-6 rounded-full object-cover border-2 border-surface" data-alt="A tiny circular profile picture of an elderly man." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtPvSWSOHVSZpWn_vKlZ37YvB-Dw4FutoP85jVgKxdLy3ZhyrsFzxQZtm9IfhnYAPcWvhh_iylBFiFb-F0L0SRdoK1rft-zLPyLSIfaUqZdbR5oInJrtsTlWkQ3RVnQ9tz03_fzNjPNKMXiD2kDAHKcvTI3Ol3ZYmiG-0WhoRNhQOwtv5dDGWCn6gvruex1K4756KZnSFrkjzz-epq7IQJzQSXPinZ-p3Q16l1kZAaV7_EZYCyANEpJ4T_YcDEkYNdLViemoIuFV3c"/>
+<img alt="User" class="w-6 h-6 rounded-full object-cover border-2 border-surface" data-alt="A tiny circular profile picture of an elderly woman." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfQes8f_XyrVxbkfvPkGPiKHFRiwr-DvQi2IR7-dtW83MkSSjQwSQ9zBy7OGgDLsgAKT4dBUj41KEfEjdkmgKQREUWLCYRcPe1tdobNy6o4Y54WeT31uSLIJCtyxluYmzVQBANTGUGvxnxWNRVHScOvE3BdbcwYAIfGPrnkcCfovI5JIxir3g4IiOstY5hqNh3NT51z6InQHBV1PdRy97xQmNhf6CBANB5HrohTrPPvkx69H8LndliZkolu8V5ApCoUQa5sjgVNVg7"/>
+<span class="font-caption text-caption text-on-surface-variant ml-3">By Sarah (Staff)</span>
+</div>
+</div>
+</div>
+</div>
+<button class="w-full mt-4 py-3 rounded-xl border border-outline-variant text-on-surface hover:bg-surface-container-low transition-colors font-label-lg text-label-lg">
+                        Load More Stories
+                    </button>
+</section>
+<!-- Community Growth & Quick Action -->
+<div class="md:col-span-12 lg:col-span-4 flex flex-col gap-gutter">
+<section class="bg-surface rounded-[24px] p-6 tactile-shadow border border-surface-container-high flex flex-col h-full">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-4">Community Connections</h3>
+<!-- Simple visual representation of growth instead of a complex chart -->
+<div class="flex-1 flex flex-col justify-center mb-6">
+<div class="flex items-end gap-2 h-32 mb-2 items-stretch">
+<div class="flex-1 bg-surface-container-highest rounded-t-lg relative group">
+<div class="absolute bottom-0 w-full bg-secondary-fixed-dim rounded-t-lg h-[40%] transition-all group-hover:h-[45%]"></div>
+</div>
+<div class="flex-1 bg-surface-container-highest rounded-t-lg relative group">
+<div class="absolute bottom-0 w-full bg-secondary-fixed-dim rounded-t-lg h-[60%] transition-all group-hover:h-[65%]"></div>
+</div>
+<div class="flex-1 bg-surface-container-highest rounded-t-lg relative group">
+<div class="absolute bottom-0 w-full bg-secondary-fixed-dim rounded-t-lg h-[75%] transition-all group-hover:h-[80%]"></div>
+</div>
+<div class="flex-1 bg-surface-container-highest rounded-t-lg relative group">
+<div class="absolute bottom-0 w-full bg-secondary rounded-t-lg h-[90%] transition-all group-hover:h-[95%] shadow-[0_0_15px_rgba(65,102,86,0.3)]"></div>
+</div>
+</div>
+<div class="flex justify-between text-caption font-caption text-on-surface-variant px-1">
+<span>Week 1</span>
+<span>Week 4</span>
+</div>
+</div>
+<div class="bg-secondary-container/50 rounded-xl p-4 mb-6">
+<p class="font-body-md text-body-md text-on-secondary-container">
+<strong class="font-bold">+15 new connections</strong> formed this month through shared stories.
+                            </p>
+</div>
+<button class="mt-auto bg-primary-container text-on-primary-container hover:bg-primary-fixed transition-colors w-full py-4 rounded-xl font-label-lg text-label-lg flex items-center justify-center gap-2 h-14 tactile-shadow">
+<span class="material-symbols-outlined">add_circle</span>
+                            Capture a Story Now
+                        </button>
+</section>
+</div>
+</div>
+</main>
+</div>
+<!-- BottomNavBar Mobile (visible only on mobile) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full bg-surface dark:bg-inverse-surface border-t border-outline-variant dark:border-outline z-50 h-[72px] pb-safe tactile-shadow">
+<div class="flex justify-around items-center h-full px-2">
+<a class="flex flex-col items-center justify-center w-full h-full text-primary font-bold" href="#">
+<div class="px-5 py-1 rounded-full bg-surface-container-highest mb-1">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+</div>
+<span class="font-caption text-[12px]">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center w-full h-full text-on-surface-variant hover:text-primary transition-colors" href="#">
+<div class="px-5 py-1 rounded-full mb-1">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">auto_stories</span>
+</div>
+<span class="font-caption text-[12px]">Stories</span>
+</a>
+<a class="flex flex-col items-center justify-center w-full h-full text-on-surface-variant hover:text-primary transition-colors" href="#">
+<div class="px-5 py-1 rounded-full mb-1">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">analytics</span>
+</div>
+<span class="font-caption text-[12px]">Insights</span>
+</a>
+</div>
+</nav>
+<script>
+        // Simple ambient subtle floating effect for cards
+        document.addEventListener('DOMContentLoaded', () => {
+            const cards = document.querySelectorAll('.tactile-shadow');
+            cards.forEach(card => {
+                card.addEventListener('mouseenter', () => {
+                    card.style.transform = 'translateY(-2px)';
+                    card.style.transition = 'transform 0.3s ease, box-shadow 0.3s ease';
+                    card.classList.add('ambient-shadow');
+                });
+                card.addEventListener('mouseleave', () => {
+                    card.style.transform = 'translateY(0)';
+                    card.classList.remove('ambient-shadow');
+                });
+            });
+        });
+    </script>
+</body></html>

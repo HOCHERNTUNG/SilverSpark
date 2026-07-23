@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SilverSpark — Interactive Product Story</title>
+  <meta name="description" content="An interactive product story explaining how SilverSpark transforms senior care through Community Memory and Singapore vocational history correlation.">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- Floating Quiet Header -->
+  <header class="header-story-nav">
+    <a href="#" class="story-brand">
+      <div class="spark-dot-live"></div>
+      SilverSpark
+    </a>
+
+    <div class="story-progress-indicator">
+      <button class="progress-pill active" data-section="0">1. Hero</button>
+      <button class="progress-pill" data-section="1">2. Invisible</button>
+      <button class="progress-pill" data-section="2">3. Speech</button>
+      <button class="progress-pill" data-section="3">4. Singapore Map</button>
+      <button class="progress-pill" data-section="4">5. Reasoning</button>
+      <button class="progress-pill" data-section="5">6. Dashboard</button>
+      <button class="progress-pill" data-section="6">7. Growth</button>
+      <button class="progress-pill" data-section="7">8. Closing</button>
+    </div>
+  </header>
+
+  <!-- Full Viewport Canvas Container -->
+  <main class="story-viewport-canvas">
+    <canvas id="singapore-graph-canvas"></canvas>
+
+    <!-- SECTION 1: Hero Story -->
+    <div class="story-narrative-section active">
+      <h1 class="headline-hero-huge">
+        We thought Active Ageing Centres needed more activities.<br>
+        <span style="color: var(--gold-deep);">They already had activities. They already had value.</span>
+      </h1>
+      <p class="headline-sub-gold">
+        What they lacked... was visibility.
+      </p>
+    </div>
+
+    <!-- SECTION 2: The Invisible Community -->
+    <div class="story-narrative-section">
+      <h2 class="headline-hero-huge" style="font-size: 48px;">
+        The Invisible Community
+      </h2>
+      <p style="font-size: 18px; color: var(--text-muted); margin-top: 12px;">
+        Initially, seniors sit in silent table silos. Hover over any person to uncover their story:
+      </p>
+
+      <div class="seniors-node-grid">
+        <div class="senior-card-node">
+          <div class="avatar-circle-node">UT</div>
+          <strong style="font-size: 16px; color: var(--text-charcoal);">Uncle Tan (87)</strong>
+          <p style="font-size: 12px; color: var(--text-muted); margin-top: 4px;">Sitting Quietly at Table 2</p>
+          <div class="floating-details-popup">🚕 Ex-Taxi Driver (42 Yrs) • Changi 1978</div>
+        </div>
+
+        <div class="senior-card-node">
+          <div class="avatar-circle-node" style="color: #38BDF8; border-color: #38BDF8;">UL</div>
+          <strong style="font-size: 16px; color: var(--text-charcoal);">Uncle Lee (82)</strong>
+          <p style="font-size: 12px; color: var(--text-muted); margin-top: 4px;">Sitting 10ft Away at Table 4</p>
+          <div class="floating-details-popup">🏗️ Terminal 1 Welder (38 Yrs)</div>
+        </div>
+
+        <div class="senior-card-node">
+          <div class="avatar-circle-node" style="color: #EC4899; border-color: #EC4899;">AM</div>
+          <strong style="font-size: 16px; color: var(--text-charcoal);">Aunty May (79)</strong>
+          <p style="font-size: 12px; color: var(--text-muted); margin-top: 4px;">Doing Crafts at Table 1</p>
+          <div class="floating-details-popup">🍲 Kampong Chef (40 Yrs)</div>
+        </div>
+
+        <div class="senior-card-node">
+          <div class="avatar-circle-node" style="color: #10B981; border-color: #10B981;">UR</div>
+          <strong style="font-size: 16px; color: var(--text-charcoal);">Uncle Raj (84)</strong>
+          <p style="font-size: 12px; color: var(--text-muted); margin-top: 4px;">Reading Book at Table 3</p>
+          <div class="floating-details-popup">🔬 Physics Teacher (31 Yrs)</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 3: Speech to Tags -->
+    <div class="story-narrative-section">
+      <div class="capture-flow-card">
+        <h3 style="font-size: 13px; font-weight: 800; color: var(--gold-deep); text-transform: uppercase; margin-bottom: 16px;">
+          SPEECH ➔ TRANSCRIPT ➔ SEMANTIC TAGS
+        </h3>
+        <div class="speech-bubble-sample">
+          "I drove taxis around Changi before the airport was built in 1978..."
+        </div>
+        <div class="semantic-tokens-row">
+          <span class="semantic-token">🚕 Taxi Driver</span>
+          <span class="semantic-token">📍 Changi 1978</span>
+          <span class="semantic-token">✈️ Airport Runway</span>
+          <span class="semantic-token">📸 SLR Photography</span>
+          <span class="semantic-token">🗣️ Hokkien</span>
+        </div>
+        <p style="font-size: 14px; color: var(--text-muted); margin-top: 20px;">
+          The audience now understands where the data comes from. No paragraphs required!
+        </p>
+      </div>
+    </div>
+
+    <!-- SECTION 4: Community Memory & Singapore Map Reveal -->
+    <div class="story-narrative-section">
+      <h2 class="headline-hero-huge" style="font-size: 48px;">
+        The Singapore Map Reveal
+      </h2>
+      <p class="headline-sub-gold" style="max-width: 800px; margin: 16px auto 0; font-size: 22px;">
+        As the Community Memory graph grows, the golden nodes slowly organize themselves into the geographic outline of Singapore.
+      </p>
+      <p style="font-size: 16px; color: var(--text-muted); margin-top: 12px;">
+        The symbolism is clear: Every senior's life story contributes to Singapore's collective story.
+      </p>
+    </div>
+
+    <!-- SECTION 5: Visual Reasoning Loop -->
+    <div class="story-narrative-section">
+      <div style="background: #FFFFFF; border: 1px solid var(--border-subtle); border-radius: 32px; padding: 40px; max-width: 900px; margin: 0 auto; box-shadow: var(--shadow-soft);">
+        <h3 style="font-size: 13px; font-weight: 800; color: var(--gold-deep); text-transform: uppercase; margin-bottom: 16px;">
+          BEHIND THE SCENES VISUAL REASONING
+        </h3>
+        <h2 style="font-family: var(--font-heading); font-size: 36px; font-weight: 800; color: var(--text-charcoal); margin-bottom: 20px;">
+          Taxi Driver ➔ 1978 ➔ Changi ➔ Airport Engineer ➔ Today's Spark
+        </h2>
+
+        <div class="reasoning-loop-box">
+          <div class="loop-step-chip">💬 Speech Capture</div>
+          <div style="font-size: 20px; color: var(--gold-deep); font-weight: 800;">➔</div>
+          <div class="loop-step-chip">🕸️ Community Memory</div>
+          <div style="font-size: 20px; color: var(--gold-deep); font-weight: 800;">➔</div>
+          <div class="loop-step-chip">⚡ Opportunity Discovery</div>
+          <div style="font-size: 20px; color: var(--gold-deep); font-weight: 800;">➔</div>
+          <div class="loop-step-chip">🍵 Real Conversation</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 6: Dashboard & Today's Spark -->
+    <div class="story-narrative-section">
+      <div class="mock-dashboard-preview max-w-4xl mx-auto">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+          <h3 style="font-family: var(--font-heading); font-size: 24px; font-weight: 800; color: var(--text-charcoal);">Today's Recommendation Engine</h3>
+          <span style="background: rgba(244, 180, 0, 0.2); color: var(--gold-deep); font-size: 12px; font-weight: 800; padding: 4px 14px; border-radius: 20px;">91% MATCH</span>
+        </div>
+
+        <div class="grid grid-cols-2 gap-4 text-left">
+          <div class="p-4 bg-amber-50 rounded-2xl border border-amber-200">
+            <strong class="text-amber-900 text-xs font-bold block mb-1">RECOMMENDED CONVERSATION SPARK</strong>
+            <p class="text-slate-900 font-semibold text-base">Uncle Tan (Table 2) ➔ Uncle Lee (Table 4)</p>
+            <p class="text-xs text-slate-600 mt-1">Prompt: "What was Changi like before Terminal 1 was built in 1978?"</p>
+          </div>
+          <div class="p-4 bg-slate-900 text-white rounded-2xl">
+            <strong class="text-amber-400 text-xs font-bold block mb-1">AAC 55" AMBIENT TV DISPLAY</strong>
+            <p class="text-slate-100 font-semibold text-sm">Did you know? 4 people in this room helped build Changi Airport in 1978!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 7: Tomorrow & Community Growth Timeline -->
+    <div class="story-narrative-section">
+      <div class="growth-timeline-card max-w-3xl mx-auto">
+        <h2 style="font-family: var(--font-heading); font-size: 36px; font-weight: 800; color: var(--text-charcoal); margin-bottom: 8px;">
+          Every Conversation Improves Tomorrow
+        </h2>
+        <p style="font-size: 15px; color: var(--text-muted);">
+          Drag the scrubber to watch the community become continuously wiser:
+        </p>
+
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 16px;">
+          <span id="growth-stage-title" style="font-size: 26px; font-weight: 800; color: var(--gold-deep);">Day 1</span>
+          <span id="growth-stage-desc" style="font-size: 14px; color: var(--text-charcoal);">Single isolated senior node (Uncle Tan)</span>
+        </div>
+
+        <input type="range" id="growth-scrubber-input" class="timeline-range-input" min="0" max="3" value="0">
+      </div>
+    </div>
+
+    <!-- SECTION 8: Closing Manifesto -->
+    <div class="story-narrative-section">
+      <h1 class="headline-hero-huge">
+        "We don't create connections.<br>
+        <span style="color: var(--gold-deep);">We reveal them."</span>
+      </h1>
+      <p class="headline-sub-gold" style="font-size: 28px; margin-top: 32px;">
+        SilverSpark.<br>
+        <span style="font-size: 20px; font-weight: 500; color: var(--text-muted);">Making Invisible Opportunities Visible.</span>
+      </p>
+    </div>
+
+    <!-- Bottom Stepper Arrow Controls -->
+    <div class="bottom-story-controls">
+      <button id="btn-prev-story" class="btn-story-arrow">←</button>
+      <span id="story-counter-label" style="font-size: 13px; font-weight: 800; color: var(--text-charcoal); font-family: monospace;">1 / 8</span>
+      <button id="btn-next-story" class="btn-story-arrow">→</button>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

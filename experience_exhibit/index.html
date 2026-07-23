@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SilverSpark — Product Experience Exhibit</title>
+  <meta name="description" content="An interactive product experience exhibit revealing how SilverSpark helps communities remember themselves.">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- Quiet Header Bar -->
+  <header class="quiet-exhibit-header">
+    <div class="brand-exhibit-title">
+      <div class="breath-node-dot"></div>
+      SilverSpark
+    </div>
+
+    <button id="btn-replay-learning" class="replay-learning-btn">
+      ▶ Replay 6 Months of Learning
+    </button>
+  </header>
+
+  <!-- Full Viewport Continuous Scene Experience Stage -->
+  <main class="scene-experience-stage">
+    <canvas id="living-roots-canvas"></canvas>
+
+    <!-- SCENE ONE: The Hook -->
+    <div class="scene-composition active">
+      <h1 class="editorial-statement-huge">
+        We thought seniors needed more activities.<br>
+        <span style="color: var(--gold-warm);">We were wrong.</span>
+      </h1>
+      <p class="editorial-subtext">
+        People do not lose their identity when they retire—they lose opportunities to express it.
+      </p>
+    </div>
+
+    <!-- SCENE TWO: The AAC Discovered -->
+    <div class="scene-composition">
+      <h2 class="editorial-statement-huge" style="font-size: 48px;">
+        An Ordinary Room Full of Invisible Expertise
+      </h2>
+      <p class="editorial-subtext" style="color: var(--text-muted); font-size: 18px; margin-top: 12px;">
+        Hover over any person in Vanguard Active Ageing Centre:
+      </p>
+
+      <div class="senior-discovery-cluster">
+        <div class="senior-organic-node">
+          <div class="node-initials">UT</div>
+          <span class="node-name-caption">Uncle Tan (87)</span>
+          <div class="floating-story-tag">🚕 Taxi Driver (42 Yrs) • Changi 1978</div>
+        </div>
+
+        <div class="senior-organic-node">
+          <div class="node-initials" style="color: #38BDF8;">UL</div>
+          <span class="node-name-caption">Uncle Lee (82)</span>
+          <div class="floating-story-tag">🏗️ Terminal 1 Welder (38 Yrs)</div>
+        </div>
+
+        <div class="senior-organic-node">
+          <div class="node-initials" style="color: #EC4899;">AM</div>
+          <span class="node-name-caption">Aunty May (79)</span>
+          <div class="floating-story-tag">🍲 Kampong Chef (40 Yrs)</div>
+        </div>
+
+        <div class="senior-organic-node">
+          <div class="node-initials" style="color: #10B981;">UR</div>
+          <span class="node-name-caption">Uncle Raj (84)</span>
+          <div class="floating-story-tag">🔬 Physics Teacher (31 Yrs)</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SCENE THREE: Golden Threads Emerge -->
+    <div class="scene-composition">
+      <h2 class="editorial-statement-huge" style="font-size: 52px;">
+        Invisible Relationships Emerge
+      </h2>
+      <p class="editorial-subtext">
+        Golden threads connect shared trades, languages, neighbourhoods, and historical memories.
+      </p>
+    </div>
+
+    <!-- SCENE FOUR: Speech Becomes Memory -->
+    <div class="scene-composition">
+      <div class="speech-transform-canvas-box">
+        <h3 style="font-size: 14px; font-weight: 700; color: var(--gold-warm); text-transform: uppercase; margin-bottom: 16px;">
+          Speech ➔ Text ➔ Community Memory
+        </h3>
+        <div class="speech-transcript-text">
+          "I used to drive taxis around Changi before the airport was built in 1978..."
+        </div>
+        <div class="drifting-memory-words">
+          <span class="memory-word-pill">🚕 Taxi Driver</span>
+          <span class="memory-word-pill">📍 Changi 1978</span>
+          <span class="memory-word-pill">✈️ Terminal 1</span>
+          <span class="memory-word-pill">📸 Photography</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- SCENE FIVE: The Beating Heart (Community Memory Constellation) -->
+    <div class="scene-composition">
+      <h2 class="editorial-statement-huge" style="font-size: 44px; margin-bottom: 12px;">
+        The Community Memory
+      </h2>
+      <p class="editorial-subtext" style="font-size: 18px; color: var(--text-muted);">
+        A living ecosystem of human capital. Click "Replay 6 Months of Learning" above to watch it grow.
+      </p>
+    </div>
+
+    <!-- SCENE SIX: The Spark Glows -->
+    <div class="scene-composition">
+      <div style="background: rgba(255,255,255,0.04); border: 1px solid var(--border-subtle); border-radius: 32px; padding: 40px 60px; text-align: center; backdrop-filter: blur(20px);">
+        <span style="font-size: 12px; font-weight: 800; color: var(--gold-warm); text-transform: uppercase; letter-spacing: 0.05em;">EVIDENCE ACCUMULATED</span>
+        <h2 style="font-family: var(--font-heading); font-size: 36px; font-weight: 800; color: #FFFFFF; margin: 12px 0;">
+          Uncle Tan ➔ Uncle Lee
+        </h2>
+        <p style="font-size: 18px; color: var(--gold-warm); font-weight: 600;">
+          "What was Changi like before Terminal 1 was built in 1978?"
+        </p>
+        <p style="font-size: 13px; color: var(--text-muted); margin-top: 12px;">
+          Shared Transport History • Shared Neighbourhood • Shared Hokkien Dialect
+        </p>
+      </div>
+    </div>
+
+    <!-- SCENE SEVEN: People Talking -->
+    <div class="scene-composition">
+      <h2 class="editorial-statement-huge" style="font-size: 48px;">
+        Human Connection Restored
+      </h2>
+      <p class="editorial-subtext">
+        Every conversation leaves something behind. Not data. Opportunity.
+      </p>
+    </div>
+
+    <!-- SCENE EIGHT: Time Acceleration -->
+    <div class="scene-composition">
+      <h2 class="editorial-statement-huge" style="font-size: 52px;">
+        Compounding Wisdom Over Time
+      </h2>
+      <p class="editorial-subtext">
+        Days become weeks. Weeks become months. The community continuously becomes wiser.
+      </p>
+    </div>
+
+    <!-- SCENE NINE: Interface Consequence -->
+    <div class="scene-composition">
+      <div class="software-morph-overlay">
+        <h3 style="font-family: var(--font-heading); font-size: 28px; font-weight: 800; color: var(--text-dark); margin-bottom: 8px;">
+          The Interface is a Consequence of the Philosophy
+        </h3>
+        <p style="font-size: 14px; color: var(--on-surface-variant); margin-bottom: 24px;">
+          Staff Command Centre • AAC Ambient 55" TV • WhatsApp Voice Briefings • Family Updates
+        </p>
+
+        <div class="grid grid-cols-2 gap-4 text-left">
+          <div class="p-4 bg-amber-50 rounded-xl border border-amber-200">
+            <strong class="text-amber-900 text-xs block mb-1">STAFF COMMAND CENTRE</strong>
+            <p class="text-xs text-slate-800 font-medium">Table 2 (Uncle Tan) & Table 4 (Uncle Lee) matched on Changi 1978 history.</p>
+          </div>
+          <div class="p-4 bg-slate-900 text-white rounded-xl">
+            <strong class="text-amber-400 text-xs block mb-1">AAC 55" AMBIENT TV</strong>
+            <p class="text-xs text-slate-200 font-medium">Did you know? 4 people in this room helped build Changi Airport in 1978!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SCENE TEN: Final Manifesto (No Buttons / No CTA) -->
+    <div class="scene-composition">
+      <h1 class="editorial-statement-huge">
+        Every conversation becomes tomorrow's opportunity.<br><br>
+        <span style="color: var(--gold-warm);">SilverSpark.</span><br>
+        <span style="font-size: 32px; font-weight: 500; color: var(--text-muted);">Making invisible opportunities visible.</span>
+      </h1>
+    </div>
+
+    <!-- Quiet Stepper Controls -->
+    <div class="quiet-stepper-nav">
+      <button id="btn-prev-exhibit" class="btn-scene-step">←</button>
+      <span id="exhibit-counter-label" style="font-size: 13px; font-weight: 700; color: #FFFFFF; font-family: monospace;">1 / 10</span>
+      <button id="btn-next-exhibit" class="btn-scene-step">→</button>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

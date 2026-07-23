@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en" class="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SilverSpark — Integrated Command Center & Community Memory Ecosystem</title>
+  <meta name="description" content="Design-consistent multi-page platform integrating all Stitch design reference pages for SilverSpark.">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <div class="app-shell">
+    <!-- UNIFIED SIDEBAR NAVIGATION -->
+    <aside class="app-sidebar">
+      <div>
+        <a href="#" class="sidebar-brand">
+          <div class="brand-dot"></div>
+          <span class="brand-name">SilverSpark</span>
+        </a>
+
+        <nav class="sidebar-menu">
+          <div class="menu-category-title">Command Center</div>
+          <a href="#" class="nav-link-item active" data-target="view-staff-dashboard">
+            <span class="material-symbols-outlined">dashboard</span>
+            Staff Command Centre
+          </a>
+          <a href="#" class="nav-link-item" data-target="view-capture-story">
+            <span class="material-symbols-outlined">mic</span>
+            Capture Story
+          </a>
+          <a href="#" class="nav-link-item" data-target="view-memory-map">
+            <span class="material-symbols-outlined">hub</span>
+            Community Memory Map
+          </a>
+          <a href="#" class="nav-link-item" data-target="view-spark-detail">
+            <span class="material-symbols-outlined">auto_awesome</span>
+            Today's Spark Detail
+          </a>
+
+          <div class="menu-category-title" style="margin-top: 16px;">Touchpoints & Profiles</div>
+          <a href="#" class="nav-link-item" data-target="view-tv-mode">
+            <span class="material-symbols-outlined">tv</span>
+            AAC 55" Ambient TV Mode
+          </a>
+          <a href="#" class="nav-link-item" data-target="view-whatsapp">
+            <span class="material-symbols-outlined">chat</span>
+            WhatsApp Channels
+          </a>
+          <a href="#" class="nav-link-item" data-target="view-uncle-tan">
+            <span class="material-symbols-outlined">person</span>
+            Senior Profile: Uncle Tan
+          </a>
+
+          <div class="menu-category-title" style="margin-top: 16px;">Ecosystem & Shader</div>
+          <a href="#" class="nav-link-item" data-target="view-marketplace">
+            <span class="material-symbols-outlined">extension</span>
+            Extensions Marketplace
+          </a>
+          <a href="#" class="nav-link-item" data-target="view-shader">
+            <span class="material-symbols-outlined">grain</span>
+            Memory Shader Canvas
+          </a>
+        </nav>
+      </div>
+
+      <div style="padding-top: 20px; border-top: 1px solid var(--outline-variant);">
+        <div style="display: flex; align-items: center; gap: 10px;">
+          <div style="width: 36px; height: 36px; border-radius: 50%; background: var(--primary-container); color: var(--on-primary-container); font-weight: 800; display: flex; align-items: center; justify-content: center; font-size: 14px;">BM</div>
+          <div>
+            <strong style="font-size: 13px; color: var(--on-surface); display: block;">Bukit Merah AAC</strong>
+            <span style="font-size: 11px; color: var(--on-surface-variant);">Staff Operations active</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- MAIN CONTENT VIEWPORT CONTAINER -->
+    <main class="app-content-viewport">
+      <!-- TOP HEADER BAR -->
+      <header class="app-topbar">
+        <div>
+          <h1 id="current-page-title" class="page-header-title">Staff Morning Command Centre</h1>
+          <p id="current-page-sub" class="page-header-sub">Vanguard AAC — Seating Floorplan & Auto-Discovered Sparks</p>
+        </div>
+
+        <div class="topbar-actions">
+          <span style="background: var(--secondary-container); color: var(--on-secondary-container); font-size: 12px; font-weight: 700; padding: 6px 14px; border-radius: 20px;">
+            100% Explicit Consent Logged
+          </span>
+          <button class="btn-primary-action nav-link-item" data-target="view-capture-story" style="display: inline-flex; align-items: center; gap: 6px;">
+            <span class="material-symbols-outlined" style="font-size: 18px;">mic</span>
+            Capture New Story
+          </button>
+        </div>
+      </header>
+
+      <!-- VIEW 1: STAFF DASHBOARD -->
+      <div id="view-staff-dashboard" class="page-view-stage active">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-6">
+          <div class="heritage-card md:col-span-2">
+            <div class="flex justify-between items-center mb-4">
+              <div>
+                <h2 class="card-title">Active Room Seating Floorplan</h2>
+                <p class="card-sub" style="margin-bottom: 0;">Seniors currently seated at Vanguard AAC (Tables 1–4)</p>
+              </div>
+              <span class="bg-amber-100 text-amber-800 text-xs font-bold px-3 py-1 rounded-full border border-amber-300">6 Sparks Discovered Today</span>
+            </div>
+
+            <div class="grid grid-cols-2 gap-4">
+              <div class="p-5 rounded-2xl bg-amber-50 border-2 border-amber-400 shadow-sm">
+                <div class="flex justify-between font-bold text-slate-900 mb-1">
+                  <span>TABLE 2 (East Aisle)</span>
+                  <span class="text-amber-800 text-xs font-extrabold">MATCH FOUND</span>
+                </div>
+                <strong class="text-base text-slate-900 block">Uncle Tan (87)</strong>
+                <p class="text-xs text-slate-600">Ex-Taxi Driver • 50 Years Navigation History</p>
+                <div class="mt-3 pt-3 border-t border-amber-200">
+                  <span class="text-xs font-bold text-amber-900">⚡ Today's Spark: Changi Kampongs (1978)</span>
+                </div>
+              </div>
+
+              <div class="p-5 rounded-2xl bg-amber-50 border-2 border-amber-400 shadow-sm">
+                <div class="flex justify-between font-bold text-slate-900 mb-1">
+                  <span>TABLE 4 (West Aisle)</span>
+                  <span class="text-amber-800 text-xs font-extrabold">MATCH FOUND</span>
+                </div>
+                <strong class="text-base text-slate-900 block">Uncle Lee (82)</strong>
+                <p class="text-xs text-slate-600">Ex-Welder • Structural Construction</p>
+                <div class="mt-3 pt-3 border-t border-amber-200">
+                  <span class="text-xs font-bold text-amber-900">⚡ Today's Spark: Terminal 1 Runway (1978)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="heritage-card">
+            <h2 class="card-title">Community Memory Stats</h2>
+            <div class="space-y-4 text-sm mt-4">
+              <div class="flex justify-between py-2 border-b border-slate-200">
+                <span class="text-slate-500">Active Seniors Today</span>
+                <strong class="text-slate-900 font-bold">42 Seniors</strong>
+              </div>
+              <div class="flex justify-between py-2 border-b border-slate-200">
+                <span class="text-slate-500">Explicit Consent Token</span>
+                <strong class="text-emerald-700 font-bold">100% (#9182)</strong>
+              </div>
+              <div class="flex justify-between py-2 border-b border-slate-200">
+                <span class="text-slate-500">Memory Graph Density</span>
+                <strong class="text-amber-700 font-bold">240 Connected Nodes</strong>
+              </div>
+              <div class="flex justify-between py-2">
+                <span class="text-slate-500">Staff Time Saved</span>
+                <strong class="text-slate-900 font-bold">1.5 Hrs / Day</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- VIEW 2: CAPTURE STORY MODAL -->
+      <div id="view-capture-story" class="page-view-stage">
+        <div class="heritage-card max-w-xl mx-auto text-center">
+          <div class="w-20 h-20 bg-amber-100 text-amber-800 rounded-full flex items-center justify-center text-4xl mx-auto mb-4 border-2 border-amber-300">🎤</div>
+          <h2 class="card-title" style="font-size: 26px;">Capture Story Spark</h2>
+          <p class="card-sub">Staff record a 30-second audio snippet during morning tea. Fine-tuned for Hokkien & Singapore dialects.</p>
+
+          <div class="bg-slate-50 p-5 rounded-2xl mb-6 border border-slate-200 text-left">
+            <div class="flex items-center justify-between mb-2">
+              <span id="consent-status-badge" class="text-xs font-bold text-emerald-700 bg-emerald-100 px-3 py-1 rounded-full">✓ EXPLICIT VERBAL CONSENT LOGGED (#9182)</span>
+              <span class="text-xs text-slate-400">Singapore AAC Standard</span>
+            </div>
+            <p id="voice-record-status" class="text-sm text-slate-700 italic">"Uncle Tan, can I record a quick 30-second memory about your taxi routes for our community screen?"</p>
+          </div>
+
+          <button id="btn-record-voice" class="btn-primary-action style-btn" style="font-size: 15px; padding: 12px 32px;">
+            🎤 Record 30-Sec Memory
+          </button>
+        </div>
+      </div>
+
+      <!-- VIEW 3: COMMUNITY MEMORY MAP -->
+      <div id="view-memory-map" class="page-view-stage">
+        <div class="heritage-card">
+          <div class="flex justify-between items-center mb-4">
+            <div>
+              <h2 class="card-title">Community Memory Knowledge Graph</h2>
+              <p class="card-sub" style="margin-bottom: 0;">Visualizing 240 connected vocational nodes and historical overlaps</p>
+            </div>
+            <div class="flex gap-2">
+              <span class="bg-amber-100 text-amber-900 text-xs font-bold px-3 py-1.5 rounded-full border border-amber-300 cursor-pointer">All Vocations</span>
+              <span class="bg-slate-100 text-slate-700 text-xs font-semibold px-3 py-1.5 rounded-full border border-slate-200 cursor-pointer">Hokkien Dialect</span>
+              <span class="bg-slate-100 text-slate-700 text-xs font-semibold px-3 py-1.5 rounded-full border border-slate-200 cursor-pointer">Changi 1978</span>
+            </div>
+          </div>
+
+          <div class="bg-slate-900 rounded-2xl p-4 overflow-hidden border border-slate-800 shadow-inner">
+            <canvas id="memory-map-graph-canvas" style="width: 100%; height: 360px;"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <!-- VIEW 4: TODAY'S SPARK DETAIL -->
+      <div id="view-spark-detail" class="page-view-stage">
+        <div class="heritage-card bg-amber-50 border-2 border-amber-300">
+          <span class="bg-amber-200 text-amber-950 text-xs font-extrabold px-4 py-1.5 rounded-full inline-block mb-3">HIGH IMPACT CONVERSATION SPARK</span>
+          <h2 class="card-title" style="font-size: 28px;">Changi Airport Terminal 1 Construction (1978)</h2>
+          <p class="text-slate-700 text-base mb-6">Uncle Tan drove taxi routes to old Changi kampongs in 1978. Uncle Lee helped weld Terminal 1 runway in 1978.</p>
+
+          <div class="bg-white p-6 rounded-2xl border border-amber-200 shadow-sm mb-6">
+            <strong class="text-amber-900 text-xs font-bold block mb-2">RECOMMENDED STAFF PROMPT:</strong>
+            <p class="text-slate-900 font-semibold text-lg italic">"Ask Uncle Tan (Table 2) and Uncle Lee (Table 4) what Changi looked like before Terminal 1 was built!"</p>
+          </div>
+
+          <div class="flex gap-4">
+            <button class="btn-primary-action">Send Audio Briefing to Staff WhatsApp</button>
+            <button class="bg-white text-slate-700 border border-slate-300 font-bold px-6 py-2.5 rounded-full text-xs">Display on 55" AAC TV Screen</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- VIEW 5: AAC 55" TV DISPLAY MODE -->
+      <div id="view-tv-mode" class="page-view-stage">
+        <div class="bg-slate-950 text-white p-16 rounded-3xl text-center border-4 border-slate-800 shadow-2xl">
+          <span class="bg-amber-400 text-slate-950 text-sm font-extrabold px-6 py-2 rounded-full inline-block mb-8">DID YOU KNOW?</span>
+          <h1 class="text-5xl font-extrabold text-white mb-6 leading-tight">4 people in this room helped build Changi Airport in 1978!</h1>
+          <p class="text-2xl text-slate-300 font-medium">Ask Uncle Tan (Table 2) and Uncle Lee (Table 4) what Changi looked like before Terminal 1 was built!</p>
+        </div>
+      </div>
+
+      <!-- VIEW 6: WHATSAPP CHANNELS -->
+      <div id="view-whatsapp" class="page-view-stage">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+          <div class="heritage-card bg-emerald-900 text-white border-none">
+            <strong class="block text-lg font-bold mb-4 text-emerald-300">📱 Staff WhatsApp Briefing Channel</strong>
+            <div class="bg-emerald-50 text-slate-900 p-5 rounded-2xl text-xs space-y-3">
+              <span class="bg-emerald-800 text-white text-xs font-bold px-2.5 py-1 rounded-full">Morning Voice Briefing (8:45 AM)</span>
+              <p class="text-slate-800 text-sm font-medium">⚡ Today's Spark: Uncle Tan (T2) & Uncle Lee (T4) overlap on Changi Airport 1978!</p>
+              <div class="bg-emerald-200 text-emerald-950 p-3 rounded-xl flex items-center gap-3 font-bold cursor-pointer">
+                <span>▶ 00:10 Audio Briefing</span>
+                <span class="text-xs font-normal text-emerald-800">Play Audio</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="heritage-card bg-emerald-900 text-white border-none">
+            <strong class="block text-lg font-bold mb-4 text-emerald-300">📱 5:00 PM Family Update Channel</strong>
+            <div class="bg-emerald-50 text-slate-900 p-5 rounded-2xl text-xs space-y-3">
+              <span class="bg-emerald-800 text-white text-xs font-bold px-2.5 py-1 rounded-full">Family Digest (5:00 PM)</span>
+              <p class="text-slate-800 text-sm font-medium">❤️ Your dad shared an amazing memory about building Changi Airport today at Vanguard AAC! Ask him about Terminal 1 during dinner tonight!</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- VIEW 7: SENIOR PROFILE UNCLE TAN -->
+      <div id="view-uncle-tan" class="page-view-stage">
+        <div class="heritage-card max-w-2xl mx-auto">
+          <div class="flex items-center gap-6 mb-6">
+            <div class="w-20 h-20 rounded-full bg-amber-100 text-amber-800 font-bold flex items-center justify-center text-3xl border-2 border-amber-400">UT</div>
+            <div>
+              <h2 class="card-title" style="font-size: 28px; margin-bottom: 2px;">Uncle Tan (87)</h2>
+              <p class="text-amber-800 font-bold text-sm">Ex-Taxi Driver • 50 Years Navigation History</p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-4 mb-6">
+            <div class="p-4 bg-slate-50 rounded-xl border border-slate-200 text-xs">
+              <span class="text-slate-500 block mb-1">Vocational Era</span>
+              <strong class="text-slate-900 text-sm">Changi Airport Kampongs (1978)</strong>
+            </div>
+            <div class="p-4 bg-slate-50 rounded-xl border border-slate-200 text-xs">
+              <span class="text-slate-500 block mb-1">Explicit Consent Verification</span>
+              <strong class="text-emerald-700 text-sm">Token #9182 Verified</strong>
+            </div>
+          </div>
+
+          <p class="text-slate-700 text-sm leading-relaxed mb-4">Navigated Singapore roads for half a century without GPS. Holds rich historical memories of early Singapore infrastructure and photography.</p>
+        </div>
+      </div>
+
+      <!-- VIEW 8: EXTENSIONS MARKETPLACE -->
+      <div id="view-marketplace" class="page-view-stage">
+        <div class="heritage-card">
+          <h2 class="card-title">Modular Extensions Ecosystem</h2>
+          <p class="card-sub">All modules plug into the exact same core Community Memory graph.</p>
+
+          <div class="grid grid-cols-2 gap-6 mt-6">
+            <div class="p-5 rounded-2xl bg-amber-50 border border-amber-200">
+              <strong class="text-amber-900 font-bold block mb-1">⚡ Conversation Spark (MVP Core)</strong>
+              <p class="text-xs text-slate-700">Discovers 1-on-1 historical overlaps between AAC seniors.</p>
+            </div>
+            <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+              <strong class="text-slate-900 font-bold block mb-1">👋 Welcome Spark</strong>
+              <p class="text-xs text-slate-700">Matches newly arrived seniors with welcoming veteran peers.</p>
+            </div>
+            <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+              <strong class="text-slate-900 font-bold block mb-1">🤝 Volunteer Spark</strong>
+              <p class="text-xs text-slate-700">Pairs youth volunteers with seniors based on trade passions.</p>
+            </div>
+            <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+              <strong class="text-slate-900 font-bold block mb-1">❤️ Family Spark</strong>
+              <p class="text-xs text-slate-700">Sends 5:00 PM dinner conversation prompts to senior family members.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- VIEW 9: SHADER CANVAS -->
+      <div id="view-shader" class="page-view-stage">
+        <div class="heritage-card">
+          <h2 class="card-title">Memory Shader Visual Ecosystem</h2>
+          <p class="card-sub">Living memory particles rendering community relationship threads in real time.</p>
+          <div class="bg-slate-900 rounded-2xl overflow-hidden p-4 border border-slate-800">
+            <canvas id="shader-ambient-canvas" style="width: 100%; height: 360px;"></canvas>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
